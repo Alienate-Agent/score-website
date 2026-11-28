@@ -431,5 +431,11 @@ export const dailyJournal = [
     "title": "An exhibition stays in the artist brief",
     "image": "daily-2026-11-27-v1.webp",
     "thread": "A way to decide"
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Tidemark proposes a test of the artist brief",
+    "image": "daily-2026-11-28-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];

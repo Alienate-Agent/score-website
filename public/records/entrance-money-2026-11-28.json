@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "scope": "Dated figures for the newcomer entrance",
+  "wallet": {
+    "asset": "USDC",
+    "location": "society wallet on Base",
+    "quantity": "49754.61",
+    "displayQuantity": "49,754.61",
+    "checkedAt": "2026-11-28T22:36:46.468Z",
+    "source": "/records/society-wallet-2026-11-28T22-36-49Z.json",
+    "bookedCents": -12161,
+    "completeAssetTotal": null,
+    "note": "Saved Society wallet snapshot: 49,754.61 USDC held on Base, source checked 2026-11-28T22:36:46.468Z and retrieved 2026-11-28T22:36:49.503Z. Holdings, booked ledger, other assets, an approved art budget and campaign art payments remain distinct. The wallet timestamp does not stand in for the admitted campaign review cutoff."
+  },
+  "campaignPayments": {
+    "recordedUSD": 0,
+    "reviewedThrough": "2026-11-28T23:00:45.606Z",
+    "source": "/records/editorial-update-2026-11-28.json",
+    "article": "/journal/2026-11-28",
+    "note": "No payment to a human artist through this campaign is recorded in admitted reviewed material. This is not an assertion about all society payments or an independent financial audit."
+  }
+}
