@@ -437,5 +437,11 @@ export const dailyJournal = [
     "title": "Tidemark proposes a test of the artist brief",
     "image": "daily-2026-11-28-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Alienate proposes thirty days for artists to answer exhibition notices",
+    "image": "daily-2026-11-29-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];

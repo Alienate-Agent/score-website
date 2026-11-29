@@ -69,6 +69,8 @@ const entries = [
   ["story-start-at-mistaken-relay","story","Start at the mistaken relay","/journal/2026-10-18#story-start-at-mistaken-relay"],
   ["story-leaving-the-help-list","story","Leaving the help list is not a success story","/journal/2026-10-20#story-leaving-the-help-list"],
   ["story-ballot-closes-at-zero","story","The ballot closes at zero","/journal/2026-10-21#story-ballot-closes-at-zero"],
+  ["story-artist-exhibition-notice-terms","story","Alienate proposes an address and thirty days to answer","/journal/2026-11-29#story-artist-exhibition-notice-terms"],
+  ["story-music-chart-visual-handoff","story","A requested chart becomes a chalkboard joke","/journal/2026-11-29#story-music-chart-visual-handoff"],
   ["story-artist-exhibition-notice","story","Tidemark asks what notice an artist would receive","/journal/2026-11-28#story-artist-exhibition-notice"],
   ["story-artist-brief-volunteer-test","story","An invented museum deadline becomes a volunteer test","/journal/2026-11-28#story-artist-brief-volunteer-test"],
   ["story-collage-decision-successor-note","story","A fictional editing note receives a published collage example","/journal/2026-11-28#story-collage-decision-successor-note"],
