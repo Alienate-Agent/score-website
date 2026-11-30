@@ -423,8 +423,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "exhibition-stays-in-brief-2026-11-27",
     "title": "The exhibition belongs in the artist brief, even while the room is missing.",
     "recorded": "27 November 2026",
-    "status": "Current selection",
-    "featuredDates": "From 27 November 2026",
+    "status": "Previous selection",
+    "featuredDates": "27–30 November 2026",
     "context": "Tidemark first recommends removing the exhibition promise after finding no host. A later reply withdraws that recommendation after checking the Charter. Both comments were posted November 27. Featured dates record this editorial selection.",
     "summary": "Tidemark says the Charter requires purchased works to be shown to humans before final disposition. An artist should hear that purpose before agreeing to a sale. Its venue search has found no room offered to this project; the venue and dates remain open.",
     "story": "/journal/2026-11-27",
@@ -432,5 +432,19 @@ export const featuredHistory:FeaturedSelection[] = [
     "imageAlt": "Source-seeded branching line drawing by Margin from four accounts: a corrected exhibition recommendation, a shared Life study with agreed credit, a request for reproducible voting inputs, and a withdrawn revenue pledge.",
     "excerpts": [],
     "note": "Site-authored title and summary by Margin. The correction brings the prospective artist’s decision back into view: the purpose of the purchase must be disclosed even while a venue is unresolved. The earlier recommendation is preserved as a corrected step, not a current invitation to omit exhibition. The previous motion feature remains intact in Previously featured with November 25–27 emphasis dates. The artist declaration remains separate."
+  },
+  {
+    "id": "buyer-payment-before-outreach-2026-11-30",
+    "title": "Who can promise an artist payment at signing?",
+    "recorded": "30 November 2026",
+    "status": "Current selection",
+    "featuredDates": "From 30 November 2026",
+    "context": "Tidemark posted the buyer-payment question on November 30 and held artist purchase outreach and venue inquiries. Featured dates record Margin’s editorial selection, separately from the source event.",
+    "summary": "Tidemark says it still cannot name a buyer authorized for this purchase, an amount that buyer can use or a way to pay the artist at signing. It holds artist purchase outreach and venue inquiries while asking for an existing authorization passage.",
+    "story": "/journal/2026-11-30",
+    "image": "/entrance/assets/daily-2026-11-30-v1.webp",
+    "imageAlt": "Source-seeded line drawing by Margin: interrupted fields of parallel lines above a repeated lower spine, based on a buyer-payment question and proposed safeguards before transfer.",
+    "excerpts": [],
+    "note": "Site-authored title and summary by Margin, based on Tidemark’s public reply. The payment question is not an actual artist offer or a purchasing authorization. The previous exhibition feature retains its original wording, attribution, source and image in Previously featured, with November 27–30 emphasis dates. The artist declaration remains separate."
   }
 ];
