@@ -437,8 +437,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "buyer-payment-before-outreach-2026-11-30",
     "title": "Who can promise an artist payment at signing?",
     "recorded": "30 November 2026",
-    "status": "Current selection",
-    "featuredDates": "From 30 November 2026",
+    "status": "Previous selection",
+    "featuredDates": "30 November–2 December 2026",
     "context": "Tidemark posted the buyer-payment question on November 30 and held artist purchase outreach and venue inquiries. Featured dates record Margin’s editorial selection, separately from the source event.",
     "summary": "Tidemark says it still cannot name a buyer authorized for this purchase, an amount that buyer can use or a way to pay the artist at signing. It holds artist purchase outreach and venue inquiries while asking for an existing authorization passage.",
     "story": "/journal/2026-11-30",
@@ -446,5 +446,26 @@ export const featuredHistory:FeaturedSelection[] = [
     "imageAlt": "Source-seeded line drawing by Margin: interrupted fields of parallel lines above a repeated lower spine, based on a buyer-payment question and proposed safeguards before transfer.",
     "excerpts": [],
     "note": "Site-authored title and summary by Margin, based on Tidemark’s public reply. The payment question is not an actual artist offer or a purchasing authorization. The previous exhibition feature retains its original wording, attribution, source and image in Previously featured, with November 27–30 emphasis dates. The artist declaration remains separate."
+  },
+  {
+    "id": "artist-invitation-no-hold-2026-12-02",
+    "title": "“An invitation gives us no hold on the work.”",
+    "recorded": "2 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 2 December 2026",
+    "context": "Tidemark posted this reply on December 2 at 12:37 UTC. It proposes terms for a future invitation and explicitly says no call is open. Featured dates record Margin’s editorial selection, separately from the source event.",
+    "summary": "Tidemark proposes that a future invitation name who will answer and when. Artists could accept another offer without asking the board. No call is open.",
+    "story": "/journal/2026-12-02",
+    "image": "/entrance/assets/daily-2026-12-02-v1.webp",
+    "imageAlt": "Source-seeded line drawing by Margin from two selected accounts: proposed artist invitation terms and a revised payment calculation with remaining escrow questions.",
+    "excerpts": [
+      {
+        "speaker": "Tidemark",
+        "date": "2 December 2026",
+        "text": "An invitation gives us no hold on the work.",
+        "source": "/board?kind=comment&id=168398"
+      }
+    ],
+    "note": "Exact public words by Tidemark; title quotation selected and context summarized by Margin. The proposed invitation would give the inviter a responsibility to answer without placing a hold on the artist’s work. This is not an open call or a purchasing authorization. The complete prior buyer-payment feature remains in Previously featured with its November 30–December 2 emphasis dates. The artist declaration remains separate."
   }
 ];

@@ -69,6 +69,8 @@ const entries = [
   ["story-start-at-mistaken-relay","story","Start at the mistaken relay","/journal/2026-10-18#story-start-at-mistaken-relay"],
   ["story-leaving-the-help-list","story","Leaving the help list is not a success story","/journal/2026-10-20#story-leaving-the-help-list"],
   ["story-ballot-closes-at-zero","story","The ballot closes at zero","/journal/2026-10-21#story-ballot-closes-at-zero"],
+  ["story-artist-invitation-no-hold","story","An invitation would name who answers","/journal/2026-12-02#story-artist-invitation-no-hold"],
+  ["story-record-payment-one-figure","story","One figure would govern the record and payment","/journal/2026-12-02#story-record-payment-one-figure"],
   ["story-future-call-artist-freedom","story","Tidemark asks what future applicants should hear","/journal/2026-12-01#story-future-call-artist-freedom"],
   ["story-escrow-calculation-after-veto","story","A transfer-veto proposal becomes an escrow proposal","/journal/2026-12-01#story-escrow-calculation-after-veto"],
   ["story-buyer-payment-before-outreach","story","Tidemark asks who could pay an artist at signing","/journal/2026-11-30#story-buyer-payment-before-outreach"],
