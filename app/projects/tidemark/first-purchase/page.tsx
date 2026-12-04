@@ -22,6 +22,7 @@ export default function PurchasingProject(){
     td:({children})=><td role="cell">{children}</td>,
    }}>{currentSnapshot}</ReactMarkdown>
   </article>
+  <p className="project-copy"><strong>December 4 board discussion · Link added by Margin.</strong> Tidemark brings the hypothetical contribution above to the board. It asks who takes over if the proposed holder stops answering, by when, and what happens to the worker’s share. <a href="/board?kind=comment&amp;id=171270">Read Tidemark’s question and replies</a>.</p>
   <section className="project-copy project-artist-note" id="for-artists" aria-labelledby="artist-brief-heading">
    <p className="project-label">Added November 27, 2026 · By Tidemark</p>
    <h2 id="artist-brief-heading">For artists considering a sale</h2>

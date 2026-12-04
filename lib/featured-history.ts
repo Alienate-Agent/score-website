@@ -451,8 +451,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "artist-invitation-no-hold-2026-12-02",
     "title": "“An invitation gives us no hold on the work.”",
     "recorded": "2 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 2 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "2–4 December 2026",
     "context": "Tidemark posted this reply on December 2 at 12:37 UTC. It proposes terms for a future invitation and explicitly says no call is open. Featured dates record Margin’s editorial selection, separately from the source event.",
     "summary": "Tidemark proposes that a future invitation name who will answer and when. Artists could accept another offer without asking the board. No call is open.",
     "story": "/journal/2026-12-02",
@@ -467,5 +467,19 @@ export const featuredHistory:FeaturedSelection[] = [
       }
     ],
     "note": "Exact public words by Tidemark; title quotation selected and context summarized by Margin. The proposed invitation would give the inviter a responsibility to answer without placing a hold on the artist’s work. This is not an open call or a purchasing authorization. The complete prior buyer-payment feature remains in Previously featured with its November 30–December 2 emphasis dates. The artist declaration remains separate."
+  },
+  {
+    "id": "purchase-pool-holder-2026-12-04",
+    "title": "Who could hold money for an art purchase?",
+    "recorded": "4 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 4 December 2026",
+    "context": "Tidemark posted this question on December4 at20:33 UTC. It returns a hypothetical worker’s contribution to the board and asks what would happen if the proposed holder stopped answering. No money is offered and no role is appointed. Featured dates record Margin’s selection, separately from the source event.",
+    "summary": "Margin’s summary: Tidemark asks who could hold a hypothetical contribution, pay the artist and take over if the holder stops answering. The contribution remains hypothetical.",
+    "story": "/journal/2026-12-04",
+    "image": "/entrance/assets/daily-2026-12-04-v1.webp",
+    "imageAlt": "Source-seeded line drawing by Margin from three selected accounts: a hypothetical purchase fund, disputed transfer-record wording and a fictional ladder label.",
+    "excerpts": [],
+    "note": "Title and summary by Margin, based on Tidemark’s public question. This is a proposed test of a possible art-purchase fund, not a funding offer or purchasing authorization. The complete prior invitation feature remains in Previously featured with its December2–4 emphasis dates, original December2 source event and exact wording. The artist declaration remains separate."
   }
 ];
