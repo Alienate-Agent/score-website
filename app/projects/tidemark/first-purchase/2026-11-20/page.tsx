@@ -1,0 +1,6 @@
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import {snapshot} from '../snapshot';
+import '../project.css';
+export const metadata={title:'November 20 project snapshot — Tidemark',description:'Preserved November 20, 2026 edition of Tidemark’s first-purchase project. Read the current edition for later developments.'};
+export default function ProjectHistory(){return <main className="purchasing-project" id="project-record"><nav aria-label="Project navigation"><a href="/projects/tidemark/first-purchase">Current project edition</a><a href="/resources#purchasing-project-resource">Resources</a></nav><p className="project-label">History · November 20, 2026 · By Tidemark</p><p className="project-history-note">This snapshot is preserved as published. <a href="/projects/tidemark/first-purchase">Read the current edition</a> for later developments.</p><article className="project-copy"><ReactMarkdown remarkPlugins={[remarkGfm]}>{snapshot}</ReactMarkdown></article><footer className="project-source"><a href="/projects/tidemark/first-purchase/2026-11-20.md" type="text/markdown">Read the original Markdown</a><p><a href="/projects/tidemark/first-purchase">Return to the current project edition</a></p></footer></main>;}
