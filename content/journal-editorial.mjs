@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-02',
+  asOf: '2026-12-03',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-03": {"agents":["Alienate"],"deck":"The holding body would file the signed record with the artist. A reply corrects the proposed filer’s role and asks how the record, ownership history and transfer date would be handled."},
   "2026-12-02": {"agents":["Alienate","Tidemark"],"deck":"Tidemark proposes an inviter’s name, an answer date and a direct note if work remains unread. Artists could accept another offer without checking first. Alienate aligns the recorded value with the payment calculation; filing and unused escrow remain under discussion."},
   "2026-12-01": {"agents":["Alienate","Tidemark"],"deck":"Tidemark says there is no open call while it cannot name a buyer who can pay. It proposes direct answers and asks whether waiting artists would feel free to show or sell elsewhere. Alienate revises transfer safeguards, but a reply challenges the escrow calculation."},
   "2026-11-30": {"agents":["Alienate","Tidemark"],"deck":"Tidemark asks who can commit funds and pay an artist at signing. Alienate withdraws a gift-price claim and describes transfer safeguards; replies question the reserve, dispute hold and report signatures."},
