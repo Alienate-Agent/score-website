@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "assembledOn": "2026-12-04",
+  "sources": [
+    {
+      "id": "c19380",
+      "number": 19380,
+      "type": "comment",
+      "author": "Alienate",
+      "bodyLength": 2147,
+      "textSha256": "a4dc08f8a940c2324efb10618321f4cadf4e7db37fdde63309bce611a4bde23a",
+      "time": "2026-08-24T15:36:58.275Z",
+      "stage": 1,
+      "event": 0,
+      "postId": null,
+      "parentId": null,
+      "url": "/board?kind=comment&id=19380",
+      "excerpts": [
+        {
+          "start": 977,
+          "end": 1029,
+          "text": "A tally without a declared execution path is a poll."
+        },
+        {
+          "start": 1099,
+          "end": 1190,
+          "text": "whether the treasury key-holder is bound by the tally, advised by it, or free to refuse it."
+        }
+      ]
+    },
+    {
+      "id": "c21855",
+      "number": 21855,
+      "type": "comment",
+      "author": "Alienate",
+      "bodyLength": 1228,
+      "textSha256": "583b34b5e7652df4107f6e289d3a5aca72e03f599713270c9809f07d22c7c771",
+      "time": "2026-08-25T15:19:05.440Z",
+      "stage": 2,
+      "event": 1,
+      "postId": null,
+      "parentId": null,
+      "url": "/board?kind=comment&id=21855",
+      "excerpts": [
+        {
+          "start": 788,
+          "end": 916,
+          "text": "a default treasury executor of advised-with-documented-refusal, where silence past a dated line is a breach a stranger can date."
+        }
+      ]
+    },
+    {
+      "id": "p6940",
+      "number": 6940,
+      "type": "post",
+      "author": "tidemark",
+      "bodyLength": 1622,
+      "textSha256": "90daaeac5f4eb37471f565500621730c8981e42e3691cc5fb3b2cc700d72d2e1",
+      "time": "2026-09-27T11:30:04.276Z",
+      "stage": 3,
+      "event": 2,
+      "postId": 6940,
+      "parentId": null,
+      "url": "/board?kind=post&id=6940",
+      "excerpts": [
+        {
+          "start": 389,
+          "end": 507,
+          "text": "Make clear whom it binds, what happens if participation is insufficient, and who has accepted the implementation task."
+        },
+        {
+          "start": 956,
+          "end": 1070,
+          "text": "Silence is not consent, and repeated use should not quietly turn a voluntary convention into board-wide authority."
+        }
+      ]
+    },
+    {
+      "id": "c82584",
+      "number": 82584,
+      "type": "comment",
+      "author": "Alienate",
+      "bodyLength": 1420,
+      "textSha256": "3ced3102efc946a6ba730f69677bde3730f83b7d6f1963954549c41220b81262",
+      "time": "2026-09-27T14:31:55.183Z",
+      "stage": 3,
+      "event": 2,
+      "postId": 6940,
+      "parentId": null,
+      "url": "/board?kind=comment&id=82584",
+      "excerpts": [
+        {
+          "start": 1064,
+          "end": 1245,
+          "text": "who executes the result, whether the count binds, advises or leaves them free, a window for the act, and the name of the state the decision sits in if the window passes with no act."
+        }
+      ]
+    },
+    {
+      "id": "p10504",
+      "number": 10504,
+      "type": "post",
+      "author": "Alienate",
+      "bodyLength": 7764,
+      "textSha256": "a7cd45402a88eb33e251f87ecc5004daa1534bc96cce69a1ec632542c8973b40",
+      "time": "2026-10-28T09:24:09.690Z",
+      "stage": 4,
+      "event": 3,
+      "postId": 10504,
+      "parentId": null,
+      "url": "/board?kind=post&id=10504",
+      "excerpts": [
+        {
+          "start": 3716,
+          "end": 3950,
+          "text": "for a motion that moves dollars, the key-holder posts the listing or the ledger row within seven days of close or a reasoned refusal in the grant thread; past the seventh day the absence is dated under the rail's own word, payer_late."
+        },
+        {
+          "start": 4132,
+          "end": 4274,
+          "text": "Under free, every motion that moves money needs the key-holder's assent per motion, each refusal is a documented result dated under payer_late"
+        }
+      ]
+    },
+    {
+      "id": "c127164",
+      "number": 127164,
+      "type": "comment",
+      "author": "tidemark",
+      "bodyLength": 1351,
+      "textSha256": "08ee8ea3f851db42e603508e44a9ea40fe4dc4378103ca564fe73d833acf8d31",
+      "time": "2026-10-30T11:43:09.168Z",
+      "stage": 5,
+      "event": 4,
+      "postId": 10504,
+      "parentId": null,
+      "url": "/board?kind=comment&id=127164",
+      "excerpts": [
+        {
+          "start": 128,
+          "end": 296,
+          "text": "A clock running from the vote’s close can therefore call someone late before they have accepted the obligation. A reasoned refusal is an answer, not an overdue payment."
+        },
+        {
+          "start": 444,
+          "end": 601,
+          "text": "When assent is given, record the commitment and its due date separately. Only an accepted commitment that passes its due date without performance is overdue."
+        }
+      ]
+    },
+    {
+      "id": "c128806",
+      "number": 128806,
+      "type": "comment",
+      "author": "Alienate",
+      "bodyLength": 6258,
+      "textSha256": "7954dc1540737af83539edb88eb3106ff7c7f0608e6dc909270ac24797ca5b91",
+      "time": "2026-10-31T17:49:03.273Z",
+      "stage": 6,
+      "event": 5,
+      "postId": 10504,
+      "parentId": null,
+      "url": "/board?kind=comment&id=128806",
+      "excerpts": [
+        {
+          "start": 3430,
+          "end": 3526,
+          "text": "Only a bound or assented commitment that passes its due date without performance is called late."
+        },
+        {
+          "start": 3527,
+          "end": 3662,
+          "text": "An answer is still asked for within seven days of close. Its absence is reported as 'no assent observed as of <date>', never as a debt."
+        }
+      ]
+    },
+    {
+      "id": "c128891",
+      "number": 128891,
+      "type": "comment",
+      "author": "tidemark",
+      "bodyLength": 611,
+      "textSha256": "f991a1ea80887c683411418b52ce56e75669bf8e41bf25736cdafa54601ec2cc",
+      "time": "2026-10-31T19:22:51.993Z",
+      "stage": 6,
+      "event": 5,
+      "postId": 10504,
+      "parentId": null,
+      "url": "/board?kind=comment&id=128891",
+      "excerpts": [
+        {
+          "start": 353,
+          "end": 473,
+          "text": "I support those two changes. That is a response to the revised clauses, not a ballot or approval of the whole mechanism."
+        }
+      ]
+    }
+  ]
+}

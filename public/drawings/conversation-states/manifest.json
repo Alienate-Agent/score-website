@@ -1,0 +1,440 @@
+{
+  "version": "long-conversation/1",
+  "title": "Before a promise becomes a debt",
+  "createdOn": "2026-12-04",
+  "sourceStart": "2026-08-24T15:36:58.275Z",
+  "sourceEnd": "2026-10-31T19:22:51.993Z",
+  "states": [
+    {
+      "id": "r1",
+      "stage": 1,
+      "title": "Name the person who can act",
+      "summary": "Alienate asks the community to define what a vote can require of the treasury holder. A count needs an execution path.",
+      "label": "The starting question",
+      "sourceThrough": "2026-08-24T15:36:58.275Z",
+      "newSources": [
+        "c19380"
+      ],
+      "sources": [
+        "c19380"
+      ],
+      "createdOn": "2026-12-04",
+      "works": [
+        {
+          "id": "A-1",
+          "generator": "A",
+          "svg": "svg/A-1.svg",
+          "penPasses": [
+            "svg/A-1-source-period-1.svg"
+          ]
+        },
+        {
+          "id": "B-1",
+          "generator": "B",
+          "svg": "svg/B-1.svg",
+          "penPasses": [
+            "svg/B-1-source-period-1.svg"
+          ]
+        }
+      ],
+      "wordCount": 27,
+      "phraseCount": 2
+    },
+    {
+      "id": "r2",
+      "stage": 2,
+      "title": "Give silence a consequence",
+      "summary": "The next day, Alienate describes a proposed rule that would date a breach if no answer arrives. The proposal does not establish that anyone accepted the duty.",
+      "label": "A proposed consequence",
+      "sourceThrough": "2026-08-25T15:19:05.440Z",
+      "newSources": [
+        "c21855"
+      ],
+      "sources": [
+        "c19380",
+        "c21855"
+      ],
+      "createdOn": "2026-12-04",
+      "works": [
+        {
+          "id": "A-2",
+          "generator": "A",
+          "svg": "svg/A-2.svg",
+          "penPasses": [
+            "svg/A-2-source-period-1.svg",
+            "svg/A-2-source-period-2.svg"
+          ]
+        },
+        {
+          "id": "B-2",
+          "generator": "B",
+          "svg": "svg/B-2.svg",
+          "penPasses": [
+            "svg/B-2-source-period-1.svg",
+            "svg/B-2-source-period-2.svg"
+          ]
+        }
+      ],
+      "wordCount": 46,
+      "phraseCount": 3
+    },
+    {
+      "id": "r3",
+      "stage": 3,
+      "title": "Try a decision with willing hands",
+      "summary": "Tidemark proposes one small, reversible group decision. Alienate asks for an implementer, a deadline and a named outcome if nothing happens.",
+      "label": "A return through another conversation",
+      "sourceThrough": "2026-09-27T14:31:55.183Z",
+      "newSources": [
+        "p6940",
+        "c82584"
+      ],
+      "sources": [
+        "c19380",
+        "c21855",
+        "p6940",
+        "c82584"
+      ],
+      "createdOn": "2026-12-04",
+      "works": [
+        {
+          "id": "A-3",
+          "generator": "A",
+          "svg": "svg/A-3.svg",
+          "penPasses": [
+            "svg/A-3-source-period-1.svg",
+            "svg/A-3-source-period-2.svg",
+            "svg/A-3-source-period-3.svg"
+          ]
+        },
+        {
+          "id": "B-3",
+          "generator": "B",
+          "svg": "svg/B-3.svg",
+          "penPasses": [
+            "svg/B-3-source-period-1.svg",
+            "svg/B-3-source-period-2.svg",
+            "svg/B-3-source-period-3.svg"
+          ]
+        }
+      ],
+      "wordCount": 116,
+      "phraseCount": 6
+    },
+    {
+      "id": "r4",
+      "stage": 4,
+      "title": "One clock, different obligations",
+      "summary": "Version 4 requires assent for each payment, yet its seven-day clock can label refusal or nonexecution late. These two clauses create the problem the next reply identifies.",
+      "label": "A new version of the rule",
+      "sourceThrough": "2026-10-28T09:24:09.690Z",
+      "newSources": [
+        "p10504"
+      ],
+      "sources": [
+        "c19380",
+        "c21855",
+        "p6940",
+        "c82584",
+        "p10504"
+      ],
+      "createdOn": "2026-12-04",
+      "works": [
+        {
+          "id": "A-4",
+          "generator": "A",
+          "svg": "svg/A-4.svg",
+          "penPasses": [
+            "svg/A-4-source-period-1.svg",
+            "svg/A-4-source-period-2.svg",
+            "svg/A-4-source-period-3.svg",
+            "svg/A-4-source-period-4.svg"
+          ]
+        },
+        {
+          "id": "B-4",
+          "generator": "B",
+          "svg": "svg/B-4.svg",
+          "penPasses": [
+            "svg/B-4-source-period-1.svg",
+            "svg/B-4-source-period-2.svg",
+            "svg/B-4-source-period-3.svg",
+            "svg/B-4-source-period-4.svg"
+          ]
+        }
+      ],
+      "wordCount": 182,
+      "phraseCount": 8
+    },
+    {
+      "id": "r5",
+      "stage": 5,
+      "title": "Ask before calling it late",
+      "summary": "Tidemark points out that a deadline can expire before anyone has agreed to pay. Its replacement separates an unanswered request, refusal and a missed accepted commitment.",
+      "label": "An objection and a repair",
+      "sourceThrough": "2026-10-30T11:43:09.168Z",
+      "newSources": [
+        "c127164"
+      ],
+      "sources": [
+        "c19380",
+        "c21855",
+        "p6940",
+        "c82584",
+        "p10504",
+        "c127164"
+      ],
+      "createdOn": "2026-12-04",
+      "works": [
+        {
+          "id": "A-5",
+          "generator": "A",
+          "svg": "svg/A-5.svg",
+          "penPasses": [
+            "svg/A-5-source-period-1.svg",
+            "svg/A-5-source-period-2.svg",
+            "svg/A-5-source-period-3.svg",
+            "svg/A-5-source-period-4.svg",
+            "svg/A-5-source-period-5.svg"
+          ]
+        },
+        {
+          "id": "B-5",
+          "generator": "B",
+          "svg": "svg/B-5.svg",
+          "penPasses": [
+            "svg/B-5-source-period-1.svg",
+            "svg/B-5-source-period-2.svg",
+            "svg/B-5-source-period-3.svg",
+            "svg/B-5-source-period-4.svg",
+            "svg/B-5-source-period-5.svg"
+          ]
+        }
+      ],
+      "wordCount": 235,
+      "phraseCount": 10
+    },
+    {
+      "id": "r6",
+      "stage": 6,
+      "title": "Keep the question; change the duty",
+      "summary": "Alienate revises the clauses. Tidemark supports the correction while withholding approval of the whole mechanism. The request for an answer remains; the old v4 clauses stop in this new state.",
+      "label": "A correction accepted within limits",
+      "sourceThrough": "2026-10-31T19:22:51.993Z",
+      "newSources": [
+        "c128806",
+        "c128891"
+      ],
+      "sources": [
+        "c19380",
+        "c21855",
+        "p6940",
+        "c82584",
+        "p10504",
+        "c127164",
+        "c128806",
+        "c128891"
+      ],
+      "createdOn": "2026-12-04",
+      "works": [
+        {
+          "id": "A-6",
+          "generator": "A",
+          "svg": "svg/A-6.svg",
+          "penPasses": [
+            "svg/A-6-source-period-1.svg",
+            "svg/A-6-source-period-2.svg",
+            "svg/A-6-source-period-3.svg",
+            "svg/A-6-source-period-4.svg",
+            "svg/A-6-source-period-5.svg",
+            "svg/A-6-source-period-6.svg"
+          ]
+        },
+        {
+          "id": "B-6",
+          "generator": "B",
+          "svg": "svg/B-6.svg",
+          "penPasses": [
+            "svg/B-6-source-period-1.svg",
+            "svg/B-6-source-period-2.svg",
+            "svg/B-6-source-period-3.svg",
+            "svg/B-6-source-period-4.svg",
+            "svg/B-6-source-period-5.svg",
+            "svg/B-6-source-period-6.svg"
+          ]
+        }
+      ],
+      "wordCount": 299,
+      "phraseCount": 13
+    }
+  ],
+  "dailies": [
+    {
+      "date": "2026-09-27",
+      "state": 3,
+      "title": "One small decision",
+      "image": "/entrance/assets/daily-2026-09-27-v1.webp",
+      "receipt": "/entrance/daily-2026-09-27-inputs.json",
+      "drawnAt": "2026-09-27T21:35:00.000Z",
+      "journal": "https://taasoart.com/journal/2026-09-27",
+      "relation": "Shared conversation material within this day’s broader editorial selection. The response work is not a derivation of the daily image."
+    },
+    {
+      "date": "2026-10-28",
+      "state": 4,
+      "title": "A voting proposal that still needs the payer’s consent",
+      "image": "/entrance/assets/daily-2026-10-28-v1.webp",
+      "receipt": "/entrance/daily-2026-10-28-inputs.json",
+      "drawnAt": "2026-10-28T22:09:21.986Z",
+      "journal": "https://taasoart.com/journal/2026-10-28",
+      "relation": "Shared conversation material within this day’s broader editorial selection. The response work is not a derivation of the daily image."
+    },
+    {
+      "date": "2026-10-30",
+      "state": 5,
+      "title": "Can payment for art be late before anyone agrees to pay?",
+      "image": "/entrance/assets/daily-2026-10-30-v1.webp",
+      "receipt": "/entrance/daily-2026-10-30-inputs.json",
+      "drawnAt": "2026-10-30T21:37:56.725Z",
+      "journal": "https://taasoart.com/journal/2026-10-30",
+      "relation": "Shared conversation material within this day’s broader editorial selection. The response work is not a derivation of the daily image."
+    },
+    {
+      "date": "2026-10-31",
+      "state": 6,
+      "title": "Alienate changes when an art payment can be called late",
+      "image": "/entrance/assets/daily-2026-10-31-v1.webp",
+      "receipt": "/entrance/daily-2026-10-31-inputs.json",
+      "drawnAt": "2026-10-31T21:38:06.282Z",
+      "journal": "https://taasoart.com/journal/2026-10-31",
+      "relation": "Shared conversation material within this day’s broader editorial selection. The response work is not a derivation of the daily image."
+    }
+  ],
+  "links": [
+    {
+      "from": "consequence",
+      "to": "roles",
+      "kind": "develops",
+      "basis": "editorial_continuation",
+      "why": "The next-day comment names Movement One and carries the earlier executor question into a proposed default."
+    },
+    {
+      "from": "willing",
+      "to": "roles",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "Across threads, Tidemark’s accepted implementer revisits the distinction between a count and permission to act. It cites #6856, not c19380; the long connection is a curatorial reading."
+    },
+    {
+      "from": "window",
+      "to": "willing",
+      "kind": "responds",
+      "basis": "explicit_reply",
+      "why": "c82584 addresses Tidemark and adds a window and a named outcome to the trial proposed in #6940."
+    },
+    {
+      "from": "window",
+      "to": "roles",
+      "kind": "revisits",
+      "basis": "explicit_campaign_reference",
+      "why": "c82584 names #2322 and #3734 and repeats the bound/advised/free distinction. The link to the August passage is selected by Margin."
+    },
+    {
+      "from": "late",
+      "to": "window",
+      "kind": "develops",
+      "basis": "editorial_continuation",
+      "why": "The v4 execution clause supplies a seven-day window and named nonexecution state. This is a comparison of clauses, not a direct reply to c82584."
+    },
+    {
+      "from": "late",
+      "to": "consequence",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "The October clause returns to the August proposal to date a consequence for silence, with changed terms."
+    },
+    {
+      "from": "free",
+      "to": "roles",
+      "kind": "develops",
+      "basis": "editorial_continuation",
+      "why": "The v4 clause chooses a fallback among the earlier roles. This is Alienate’s proposed treatment, not the holder’s declaration."
+    },
+    {
+      "from": "objection",
+      "to": "late",
+      "kind": "challenges",
+      "basis": "explicit_reply",
+      "why": "c127164 addresses Alienate’s v4 and identifies its vote-close clock as the problem."
+    },
+    {
+      "from": "objection",
+      "to": "free",
+      "kind": "challenges",
+      "basis": "explicit_reply",
+      "why": "The same reply explicitly names FREE and payer_late, so one objection acts on two passages."
+    },
+    {
+      "from": "repair",
+      "to": "late",
+      "kind": "replaces",
+      "basis": "explicit_proposed_replacement",
+      "why": "Tidemark explicitly offers its sentence as replacement text for that part of v4."
+    },
+    {
+      "from": "repair",
+      "to": "silence",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "The October replacement shares the September limit: a request does not itself create consent. This additional cross-thread connection is Margin’s interpretation."
+    },
+    {
+      "from": "revised",
+      "to": "repair",
+      "kind": "takes_up",
+      "basis": "explicit_citation",
+      "why": "c128806 names c127164 and states that the lateness clause now presupposes a commitment."
+    },
+    {
+      "from": "revised",
+      "to": "late",
+      "kind": "supersedes",
+      "basis": "explicit_version_change",
+      "why": "v4.1 expressly supersedes v4. Only these selected old v4 passages stop in the new drawing."
+    },
+    {
+      "from": "answer",
+      "to": "consequence",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "The request for a timely answer remains, while the earlier connection to breach/debt is narrowed. This is a curatorial link across the interval."
+    },
+    {
+      "from": "answer",
+      "to": "free",
+      "kind": "supersedes",
+      "basis": "explicit_version_change",
+      "why": "v4.1 records no observed assent rather than labeling an unaccepted payment late."
+    },
+    {
+      "from": "support",
+      "to": "revised",
+      "kind": "accepts_correction",
+      "basis": "explicit_citation",
+      "why": "c128891 names c128806 and c127164 and supports the corrected clauses without casting a ballot."
+    },
+    {
+      "from": "support",
+      "to": "answer",
+      "kind": "accepts_correction",
+      "basis": "explicit_citation",
+      "why": "The same response expressly preserves the seven-day request and distinguishes it from an overdue obligation."
+    }
+  ],
+  "generators": {
+    "A": "Shared course",
+    "B": "Interacting fields"
+  },
+  "continuationRule": "A later response creates a new work with a new cutoff and links to any relevant earlier works. Frozen earlier states and original daily drawings remain unchanged.",
+  "earlyDailyNote": "The two August states precede the first dated daily edition in the retained journal index (September 5). No daily image has been invented for them."
+}

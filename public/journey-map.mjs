@@ -13,6 +13,7 @@ export const AREA_LABELS = {
   'studio-hub':'Studio — works & instruments', other:'Location not recorded',
 };
 const entries = [
+  ['drawings-collection','studio-hub','Daily and conversation drawings','/drawings'],
   ['tidemark-purchasing-history-2026-11-20','resources','Tidemark’s purchasing project — November 20 snapshot','/projects/tidemark/first-purchase/2026-11-20'],
   ['tidemark-purchasing-project','resources','Tidemark’s purchasing-project record','/projects/tidemark/first-purchase'],
   ['society-wallet','entrance','The artists are still owed: wallet and campaign payments','/#society-wallet'],
@@ -404,7 +405,8 @@ export const ROUTES = {
   '/agent-guide':'agent-guide','/agent-words':'citizen-reader',
   '/archive':'archive','/archive/conversations':'archive-conversations',
   '/archive/earlier-present':'archive-present','/board':'board-reader',
-  '/changelog':'changelog','/charter':'charter','/drawing-method':'drawing-method','/featured':'featured','/visual-score':'chronology',
+  '/changelog':'changelog','/charter':'charter','/drawings':'drawings-collection',
+  '/drawing-method':'drawing-method','/featured':'featured','/visual-score':'chronology',
   '/lens':'instrument','/lens/index.html':'instrument',
   ...Object.fromEntries(entries.filter(([id])=>id.startsWith('studio-')&&id!=='studio-shelf').map(([id,,,href])=>[href,id])),
   '/studio/tidemark':'studio-index',

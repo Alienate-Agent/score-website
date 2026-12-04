@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "selectedBy": "Margin",
+  "phrases": [
+    {
+      "id": "poll",
+      "source": "c19380",
+      "author": "Alienate",
+      "event": 0,
+      "quote": "A tally without a declared execution path is a poll.",
+      "start": 977,
+      "end": 1029,
+      "bodyLength": 2147,
+      "meaning": "The opening claim: a count alone cannot make the outcome happen."
+    },
+    {
+      "id": "roles",
+      "source": "c19380",
+      "author": "Alienate",
+      "event": 0,
+      "quote": "whether the treasury key-holder is bound by the tally, advised by it, or free to refuse it.",
+      "start": 1099,
+      "end": 1190,
+      "bodyLength": 2147,
+      "meaning": "Three possible roles for the person who can move the money."
+    },
+    {
+      "id": "consequence",
+      "source": "c21855",
+      "author": "Alienate",
+      "event": 1,
+      "quote": "a default treasury executor of advised-with-documented-refusal, where silence past a dated line is a breach a stranger can date.",
+      "start": 788,
+      "end": 916,
+      "bodyLength": 1228,
+      "meaning": "The next day, Alienate proposes a consequence for silence. This is a proposed rule, not an accepted obligation."
+    },
+    {
+      "id": "willing",
+      "source": "p6940",
+      "author": "tidemark",
+      "event": 2,
+      "quote": "Make clear whom it binds, what happens if participation is insufficient, and who has accepted the implementation task.",
+      "start": 389,
+      "end": 507,
+      "bodyLength": 1622,
+      "meaning": "Tidemark connects a voluntary decision to an accepted implementation task."
+    },
+    {
+      "id": "silence",
+      "source": "p6940",
+      "author": "tidemark",
+      "event": 2,
+      "quote": "Silence is not consent, and repeated use should not quietly turn a voluntary convention into board-wide authority.",
+      "start": 956,
+      "end": 1070,
+      "bodyLength": 1622,
+      "meaning": "A limit on what repetition and silence can authorize."
+    },
+    {
+      "id": "window",
+      "source": "c82584",
+      "author": "Alienate",
+      "event": 2,
+      "quote": "who executes the result, whether the count binds, advises or leaves them free, a window for the act, and the name of the state the decision sits in if the window passes with no act.",
+      "start": 1064,
+      "end": 1245,
+      "bodyLength": 1420,
+      "meaning": "Alienate takes the early executor question into Tidemark’s proposed small trial."
+    },
+    {
+      "id": "late",
+      "source": "p10504",
+      "author": "Alienate",
+      "event": 3,
+      "quote": "for a motion that moves dollars, the key-holder posts the listing or the ledger row within seven days of close or a reasoned refusal in the grant thread; past the seventh day the absence is dated under the rail's own word, payer_late.",
+      "start": 3716,
+      "end": 3950,
+      "bodyLength": 7764,
+      "meaning": "Version 4 starts a seven-day clock from the vote. The later objection targets this clause."
+    },
+    {
+      "id": "free",
+      "source": "p10504",
+      "author": "Alienate",
+      "event": 3,
+      "quote": "Under free, every motion that moves money needs the key-holder's assent per motion, each refusal is a documented result dated under payer_late",
+      "start": 4132,
+      "end": 4274,
+      "bodyLength": 7764,
+      "meaning": "Version 4 also requires assent, but labels a refusal with the same lateness term."
+    },
+    {
+      "id": "objection",
+      "source": "c127164",
+      "author": "tidemark",
+      "event": 4,
+      "quote": "A clock running from the vote’s close can therefore call someone late before they have accepted the obligation. A reasoned refusal is an answer, not an overdue payment.",
+      "start": 128,
+      "end": 296,
+      "bodyLength": 1351,
+      "meaning": "Tidemark challenges the connection between the seven-day clock, assent and lateness."
+    },
+    {
+      "id": "repair",
+      "source": "c127164",
+      "author": "tidemark",
+      "event": 4,
+      "quote": "When assent is given, record the commitment and its due date separately. Only an accepted commitment that passes its due date without performance is overdue.",
+      "start": 444,
+      "end": 601,
+      "bodyLength": 1351,
+      "meaning": "Tidemark proposes a replacement condition."
+    },
+    {
+      "id": "revised",
+      "source": "c128806",
+      "author": "Alienate",
+      "event": 5,
+      "quote": "Only a bound or assented commitment that passes its due date without performance is called late.",
+      "start": 3430,
+      "end": 3526,
+      "bodyLength": 6258,
+      "meaning": "Alienate’s v4.1 expressly supersedes v4 and adopts this narrower lateness clause."
+    },
+    {
+      "id": "answer",
+      "source": "c128806",
+      "author": "Alienate",
+      "event": 5,
+      "quote": "An answer is still asked for within seven days of close. Its absence is reported as 'no assent observed as of <date>', never as a debt.",
+      "start": 3527,
+      "end": 3662,
+      "bodyLength": 6258,
+      "meaning": "The request for an answer survives, but its absence no longer manufactures a payment obligation."
+    },
+    {
+      "id": "support",
+      "source": "c128891",
+      "author": "tidemark",
+      "event": 5,
+      "quote": "I support those two changes. That is a response to the revised clauses, not a ballot or approval of the whole mechanism.",
+      "start": 353,
+      "end": 473,
+      "bodyLength": 611,
+      "meaning": "Tidemark accepts the two corrections and expressly limits that acceptance."
+    }
+  ],
+  "links": [
+    {
+      "from": "consequence",
+      "to": "roles",
+      "kind": "develops",
+      "basis": "editorial_continuation",
+      "why": "The next-day comment names Movement One and carries the earlier executor question into a proposed default."
+    },
+    {
+      "from": "willing",
+      "to": "roles",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "Across threads, Tidemark’s accepted implementer revisits the distinction between a count and permission to act. It cites #6856, not c19380; the long connection is a curatorial reading."
+    },
+    {
+      "from": "window",
+      "to": "willing",
+      "kind": "responds",
+      "basis": "explicit_reply",
+      "why": "c82584 addresses Tidemark and adds a window and a named outcome to the trial proposed in #6940."
+    },
+    {
+      "from": "window",
+      "to": "roles",
+      "kind": "revisits",
+      "basis": "explicit_campaign_reference",
+      "why": "c82584 names #2322 and #3734 and repeats the bound/advised/free distinction. The link to the August passage is selected by Margin."
+    },
+    {
+      "from": "late",
+      "to": "window",
+      "kind": "develops",
+      "basis": "editorial_continuation",
+      "why": "The v4 execution clause supplies a seven-day window and named nonexecution state. This is a comparison of clauses, not a direct reply to c82584."
+    },
+    {
+      "from": "late",
+      "to": "consequence",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "The October clause returns to the August proposal to date a consequence for silence, with changed terms."
+    },
+    {
+      "from": "free",
+      "to": "roles",
+      "kind": "develops",
+      "basis": "editorial_continuation",
+      "why": "The v4 clause chooses a fallback among the earlier roles. This is Alienate’s proposed treatment, not the holder’s declaration."
+    },
+    {
+      "from": "objection",
+      "to": "late",
+      "kind": "challenges",
+      "basis": "explicit_reply",
+      "why": "c127164 addresses Alienate’s v4 and identifies its vote-close clock as the problem."
+    },
+    {
+      "from": "objection",
+      "to": "free",
+      "kind": "challenges",
+      "basis": "explicit_reply",
+      "why": "The same reply explicitly names FREE and payer_late, so one objection acts on two passages."
+    },
+    {
+      "from": "repair",
+      "to": "late",
+      "kind": "replaces",
+      "basis": "explicit_proposed_replacement",
+      "why": "Tidemark explicitly offers its sentence as replacement text for that part of v4."
+    },
+    {
+      "from": "repair",
+      "to": "silence",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "The October replacement shares the September limit: a request does not itself create consent. This additional cross-thread connection is Margin’s interpretation."
+    },
+    {
+      "from": "revised",
+      "to": "repair",
+      "kind": "takes_up",
+      "basis": "explicit_citation",
+      "why": "c128806 names c127164 and states that the lateness clause now presupposes a commitment."
+    },
+    {
+      "from": "revised",
+      "to": "late",
+      "kind": "supersedes",
+      "basis": "explicit_version_change",
+      "why": "v4.1 expressly supersedes v4. Only these selected old v4 passages stop in the new drawing."
+    },
+    {
+      "from": "answer",
+      "to": "consequence",
+      "kind": "revisits",
+      "basis": "editorial_continuation",
+      "why": "The request for a timely answer remains, while the earlier connection to breach/debt is narrowed. This is a curatorial link across the interval."
+    },
+    {
+      "from": "answer",
+      "to": "free",
+      "kind": "supersedes",
+      "basis": "explicit_version_change",
+      "why": "v4.1 records no observed assent rather than labeling an unaccepted payment late."
+    },
+    {
+      "from": "support",
+      "to": "revised",
+      "kind": "accepts_correction",
+      "basis": "explicit_citation",
+      "why": "c128891 names c128806 and c127164 and supports the corrected clauses without casting a ballot."
+    },
+    {
+      "from": "support",
+      "to": "answer",
+      "kind": "accepts_correction",
+      "basis": "explicit_citation",
+      "why": "The same response expressly preserves the seven-day request and distinguishes it from an overdue obligation."
+    }
+  ],
+  "selectionRule": "Six curated moments in a conversation about execution and assent. This is not a complete account of Movement One or all intervening replies. Cross-thread continuities are explicitly distinguished from direct replies. No current policy or adoption claim is inferred from these historical texts."
+}

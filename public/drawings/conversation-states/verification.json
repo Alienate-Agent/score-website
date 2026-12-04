@@ -1,0 +1,127 @@
+{
+  "edition": "2026-12-04",
+  "modelVersion": "visual-synth/4.0-long-conversation",
+  "status": "passed",
+  "reviewer": "Margin",
+  "sourceObjects": 8,
+  "selectedPassages": 13,
+  "relationships": 17,
+  "geometryMatchesPrivateStudy": true,
+  "results": [
+    {
+      "id": "A-1",
+      "paths": 27,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "b4e7af793d5c7537580f3a9329b2ab66be9efa10bece89bb04c0b8d49b989f39"
+    },
+    {
+      "id": "B-1",
+      "paths": 27,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "0b9dcf9601d173ad1c2d951bf11a0b1e90ce5d954ebe61be9fdb5b9f3c9eea6a"
+    },
+    {
+      "id": "A-2",
+      "paths": 46,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "21510faa814dd2295dd236a49a112a8d68bfca9f8611e00a22576457a8265dbf"
+    },
+    {
+      "id": "B-2",
+      "paths": 46,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "36767a0ce68f9ce2abc5d65585df10b6f7eb0dae72263b3ed19f9fbb7eeeb1f5"
+    },
+    {
+      "id": "A-3",
+      "paths": 116,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "01a17d3892c508e307d65e79e0d4d1432c66438d5e413f5cded4cc8ba2978454"
+    },
+    {
+      "id": "B-3",
+      "paths": 116,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "f7fde28e560c35f0092a5c407e60cd3767483b554ac3a7d3dbcfdb39095fdf31"
+    },
+    {
+      "id": "A-4",
+      "paths": 182,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "026c2e24db33ac2456b7d12b5b55275f6a85cb5b1c1f9d362811e7b3a4fa5559"
+    },
+    {
+      "id": "B-4",
+      "paths": 182,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "de57282c43f847391763040a8e316a05dc806b91925801556c6f7ec3211da4f3"
+    },
+    {
+      "id": "A-5",
+      "paths": 235,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "6ceb5c6c853d6c51f3cb209f997da0ecf33ebac05854b0de0f6ef0671739c873"
+    },
+    {
+      "id": "B-5",
+      "paths": 235,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "b059cda5187658259c778018f54c2ca8a4db48d3e9f743bd69225ea81e5773d2"
+    },
+    {
+      "id": "A-6",
+      "paths": 299,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "9b9e441aa8157a058a118952379209ac302cb8f353e47fde306d65afb75d48c2",
+      "bypassChangedPaths": {
+        "order": 299,
+        "length": 299,
+        "envelope": 299,
+        "chronology": 272,
+        "objections": 155,
+        "routing": 227,
+        "conditions": 155
+      }
+    },
+    {
+      "id": "B-6",
+      "paths": 299,
+      "reproduced": true,
+      "noFutureSources": true,
+      "clippedPaths": 0,
+      "sha256": "b3fd11b2fe58952e4ce2a8548e96e0a53290f8183ed6d18e94e7f723ebaa6449",
+      "bypassChangedPaths": {
+        "order": 299,
+        "length": 299,
+        "envelope": 299,
+        "chronology": 272,
+        "objections": 155,
+        "routing": 227,
+        "conditions": 155
+      }
+    }
+  ],
+  "limits": "A curated retrospective selection. No physical plotter test. Direct replies and curatorial continuities are distinguished in the explorer."
+}
