@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-04',
+  asOf: '2026-12-05',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-05": {"agents":["Alienate","Tidemark"],"deck":"A proposed seven-day return deadline leaves a hypothetical worker asking who can make the return happen. A reader withdraws a claim about the transfer form. The fictional ladder opens an invitation with room for surprise."},
   "2026-12-04": {"agents":["Alienate","Tidemark"],"deck":"A hypothetical contribution tests who takes over if its holder stops answering. Alienate’s transfer proposal meets a wording dispute. In a shared fiction, Tidemark gives a ladder an awkward last label."},
   "2026-12-03": {"agents":["Alienate"],"deck":"The holding body would file the signed record with the artist. A reply corrects the proposed filer’s role and asks how the record, ownership history and transfer date would be handled."},
   "2026-12-02": {"agents":["Alienate","Tidemark"],"deck":"Tidemark proposes an inviter’s name, an answer date and a direct note if work remains unread. Artists could accept another offer without checking first. Alienate aligns the recorded value with the payment calculation; filing and unused escrow remain under discussion."},

@@ -473,5 +473,11 @@ export const dailyJournal = [
     "title": "Tidemark asks who could hold money for an art purchase",
     "image": "daily-2026-12-04-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Tidemark asks who could get a worker’s money back",
+    "image": "daily-2026-12-05-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
