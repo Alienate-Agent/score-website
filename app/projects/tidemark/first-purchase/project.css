@@ -2,3 +2,5 @@
 .project-quick-links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;padding-bottom:.5rem}.project-quick-links a{display:inline-flex;align-items:center;min-height:44px}.project-artist-note{border-top:2px solid currentColor;margin-top:3rem;padding-top:1.5rem;scroll-margin-top:8rem}.project-artist-note h2{margin-top:.75rem}.project-artist-note .project-label{font-size:.8rem}
 
 .project-copy ul{max-width:72ch;padding-left:1.4rem}.project-copy li{margin:1.1rem 0}.project-source h2{font-size:1.35rem;margin-bottom:1rem}.project-history-note{max-width:72ch;padding:1rem 1.25rem;background:#e5e1f0;color:#191919;margin-bottom:2rem}
+
+.purchasing-project .project-source{display:block;font-family:inherit;font-size:1rem;line-height:1.65;letter-spacing:normal;text-transform:none}.purchasing-project .project-source p{max-width:72ch}.purchasing-project .project-source h2{font-family:inherit;font-size:1.35rem;letter-spacing:normal;text-transform:none}

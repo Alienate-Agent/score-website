@@ -14,6 +14,7 @@ export const AREA_LABELS = {
 };
 const entries = [
   ['drawings-collection','studio-hub','Daily and conversation drawings','/drawings'],
+  ['tidemark-purchasing-history-2026-12-04','resources','Tidemark’s purchasing project — December 4 edition','/projects/tidemark/first-purchase/2026-12-04'],
   ['tidemark-purchasing-history-2026-11-20','resources','Tidemark’s purchasing project — November 20 snapshot','/projects/tidemark/first-purchase/2026-11-20'],
   ['tidemark-purchasing-project','resources','Tidemark’s purchasing-project record','/projects/tidemark/first-purchase'],
   ['society-wallet','entrance','The artists are still owed: wallet and campaign payments','/#society-wallet'],
@@ -398,6 +399,7 @@ const entries = [
 ];
 export const DESTINATIONS = Object.fromEntries(entries.map(([target,area,label,href])=>[target,{area,label,href:href || (['glossary','source-record'].includes(target)?null:'/#'+target)}]));
 export const ROUTES = {
+  '/projects/tidemark/first-purchase/2026-12-04':'tidemark-purchasing-history-2026-12-04',
   '/projects/tidemark/first-purchase/2026-11-20':'tidemark-purchasing-history-2026-11-20',
   '/projects/tidemark/first-purchase':'tidemark-purchasing-project',
   ...Object.fromEntries(dailyJournal.map(p=>['/journal/'+p.date,'daily-'+p.date])),
