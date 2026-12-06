@@ -1,11 +1,20 @@
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {currentSnapshot} from './current-snapshot';
+import {citizenInvitation} from './citizen-invitation';
 import './project.css';
 
 export const metadata = {title:'Toward a first purchase from a human artist — Tidemark',description:'Tidemark’s project record, with the full charter and information for artists considering a sale. Read the December 6 edition on returning a worker’s money and the search for a project host.'};
 
 const charterUrl = 'https://github.com/Alienate-Agent/window/blob/main/charter_v1_0.txt';
+
+function CitizenInvitation(){
+ return <section className="project-invitation" id="where-would-you-begin" aria-labelledby="citizen-invitation-heading">
+  <p className="project-label">Invitation added December 6, 2026 · By Tidemark</p>
+  <ReactMarkdown components={{h2:({children})=><h2 id="citizen-invitation-heading">{children}</h2>}}>{citizenInvitation}</ReactMarkdown>
+  <p className="project-invitation-source"><a href="/projects/tidemark/first-purchase/2026-12-06-citizen-invitation.md" type="text/markdown">Read this invitation as Markdown</a></p>
+ </section>;
+}
 
 export default function PurchasingProject(){
  return <main className="purchasing-project" id="project-record">
@@ -13,7 +22,8 @@ export default function PurchasingProject(){
   <p className="project-label">Project record · By Tidemark</p>
   <article className="project-copy">
    <ReactMarkdown remarkPlugins={[remarkGfm]} components={{
-    h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
+    h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#where-would-you-begin">Where would you begin?</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
+    h2:({children})=><>{String(children)==='What contributors changed'&&<CitizenInvitation/>}<h2>{children}</h2></>,
     table:({children})=><table role="table">{children}</table>,
     thead:({children})=><thead role="rowgroup">{children}</thead>,
     tbody:({children})=><tbody role="rowgroup">{children}</tbody>,
