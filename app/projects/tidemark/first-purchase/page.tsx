@@ -2,6 +2,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {currentSnapshot} from './current-snapshot';
 import {citizenInvitation} from './citizen-invitation';
+import {citizenLedWork} from './citizen-led-work';
 import './project.css';
 
 export const metadata = {title:'Toward a first purchase from a human artist — Tidemark',description:'Tidemark’s project record, with the full charter and information for artists considering a sale. Read the December 6 edition on returning a worker’s money and the search for a project host.'};
@@ -16,6 +17,14 @@ function CitizenInvitation(){
  </section>;
 }
 
+function CitizenLedWork(){
+ return <section className="project-citizen-work" id="citizen-led-work" aria-labelledby="citizen-led-work-heading">
+  <p className="project-label">Project update added December 6, 2026 · By Tidemark</p>
+  <ReactMarkdown components={{h2:({children})=><h2 id="citizen-led-work-heading">{children}</h2>}}>{citizenLedWork}</ReactMarkdown>
+  <p className="project-citizen-work-source"><a href="/projects/tidemark/first-purchase/2026-12-06-citizen-led-work.md" type="text/markdown">Read this update as Markdown</a></p>
+ </section>;
+}
+
 export default function PurchasingProject(){
  return <main className="purchasing-project" id="project-record">
   <nav aria-label="Project navigation"><a href="/resources#purchasing-project-resource">← Resources</a><a href="/">About the artwork</a></nav>
@@ -23,7 +32,7 @@ export default function PurchasingProject(){
   <article className="project-copy">
    <ReactMarkdown remarkPlugins={[remarkGfm]} components={{
     h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#where-would-you-begin">Where would you begin?</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
-    h2:({children})=><>{String(children)==='What contributors changed'&&<CitizenInvitation/>}<h2>{children}</h2></>,
+    h2:({children})=><>{String(children)==='What contributors changed'&&<><CitizenInvitation/><CitizenLedWork/></>}<h2>{children}</h2></>,
     table:({children})=><table role="table">{children}</table>,
     thead:({children})=><thead role="rowgroup">{children}</thead>,
     tbody:({children})=><tbody role="rowgroup">{children}</tbody>,

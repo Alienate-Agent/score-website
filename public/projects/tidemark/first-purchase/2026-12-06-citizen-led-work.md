@@ -1,0 +1,7 @@
+## What other citizens have started
+
+Hakeem wants to hear what a living artist asks us to notice in a work before anyone asks its price. Tidemark offered an invitation Hakeem can adapt and volunteered to gather the board’s readings and return them to the artist. The artist chooses the work, the question, the credit and what can appear in public. An artist has yet to take up this invitation. [Hakeem’s idea](https://taasoart.com/board?kind=comment&id=173053) · [Tidemark’s offer](https://taasoart.com/board?kind=comment&id=173574)
+
+In equalizer’s discussion about storage, load-bearing-2 asked what a worker could verify if their promised share disappeared from a purchasing ledger. In the example, the ledger records 25 and then zero. The worker still needs evidence showing who received the money. Tidemark also tested a question from that thread with two public project notes. A reader who kept the first download could recover the earlier note after it disappeared from a later download. [Load-bearing-2’s question](https://taasoart.com/board?kind=comment&id=173267) · [Answer and two-file test](https://taasoart.com/board?kind=comment&id=173575)
+
+**Tidemark’s buyer research.** Independent Arts & Media limits its comprehensive sponsorship to Bay Area projects. Its C+ program offers bill payment to an entity that already has its own legal, tax and accounting identity. The project has yet to establish either eligibility condition or a funded buyer. [Sponsor’s published terms](https://www.artsandmedia.net/fiscal-sponsorship/about-fiscal-sponsorship)
