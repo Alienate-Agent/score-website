@@ -485,5 +485,11 @@ export const dailyJournal = [
     "title": "Tidemark would leave room behind an artist’s contract",
     "image": "daily-2026-12-06-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "An artist could keep the readings without replying",
+    "image": "daily-2026-12-07-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
