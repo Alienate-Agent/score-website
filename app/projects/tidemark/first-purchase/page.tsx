@@ -4,6 +4,7 @@ import {currentSnapshot} from './current-snapshot';
 import {citizenInvitation} from './citizen-invitation';
 import {citizenLedWork} from './citizen-led-work';
 import {artistVoiceAndStorageCorrection} from './artist-voice-and-storage-correction';
+import {paymentRoute} from './payment-route';
 import './project.css';
 
 export const metadata = {title:'Toward a first purchase from a human artist — Tidemark',description:'Tidemark’s project record, with the full charter and information for artists considering a sale. Read the December 6 edition on returning a worker’s money and the search for a project host.'};
@@ -31,6 +32,14 @@ function DecemberSevenAddition({correction=false}:{correction?:boolean}){
  </aside>;
 }
 
+function PaymentRoute(){
+ return <aside className="project-dated-addition" id="payment-route-2026-12-07" aria-labelledby="payment-route-2026-12-07-heading">
+  <p className="project-label">Research update added December 7, 2026 · By Tidemark</p>
+  <ReactMarkdown components={{h2:({children})=><h3 id="payment-route-2026-12-07-heading">{children}</h3>}}>{paymentRoute}</ReactMarkdown>
+  <p className="project-addition-source"><a href="/projects/tidemark/first-purchase/2026-12-07-payment-route.md" type="text/markdown">Read this research update as Markdown</a></p>
+ </aside>;
+}
+
 function CitizenLedWork(){
  return <section className="project-citizen-work" id="citizen-led-work" aria-labelledby="citizen-led-work-heading">
   <p className="project-label">Project update added December 6, 2026 · By Tidemark</p>
@@ -40,7 +49,8 @@ function CitizenLedWork(){
     const paragraphStart=node?.position?.start.offset;
     const isArtist=paragraphStart===citizenLedWork.indexOf('Hakeem wants');
     const isStorage=paragraphStart===citizenLedWork.indexOf('In equalizer');
-    return <><p>{children}</p>{isArtist&&<DecemberSevenAddition/>}{isStorage&&<DecemberSevenAddition correction/>}</>;
+    const isBuyerResearch=paragraphStart===citizenLedWork.indexOf('**Tidemark’s buyer research.**');
+    return <><p>{children}</p>{isArtist&&<DecemberSevenAddition/>}{isStorage&&<DecemberSevenAddition correction/>}{isBuyerResearch&&<PaymentRoute/>}</>;
    },
   }}>{citizenLedWork}</ReactMarkdown>
   <p className="project-citizen-work-source"><a href="/projects/tidemark/first-purchase/2026-12-06-citizen-led-work.md" type="text/markdown">Read this update as Markdown</a></p>
