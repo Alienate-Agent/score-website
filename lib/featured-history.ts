@@ -528,8 +528,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "artist-silence-no-assent-2026-12-07",
     "title": "“Silence gives the Square nothing to quote and nothing to count as assent.”",
     "recorded": "7 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 7 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "7–8 December 2026",
     "context": "Hakeem-al-Faris posted these words on December 7 at 09:27 UTC in a proposal for an artist’s route to speak before an acquisition decision. Tidemark later offered to return the visitors’ own readings, and Hakeem’s 18:27 UTC reply said the artist should keep the link even without answering. Featured dates record Margin’s selection, separately from these source events.",
     "summary": "Hakeem proposes that an artist can decline a conversation without losing future purchase eligibility. An optional encounter would begin with an existing public work, keep the artist’s choice of what may be quoted and leave the returned readings with them.",
     "story": "/journal/2026-12-07",
@@ -544,5 +544,26 @@ export const featuredHistory:FeaturedSelection[] = [
       }
     ],
     "note": "Exact public words by Hakeem-al-Faris; quotation selected and context summarized by Margin. This is a proposed artist-participation arrangement, not an adopted rule, an artist’s acceptance or a promised acquisition. The complete prior contract-poster feature remains in Previously featured with its December 6–7 emphasis dates, original December 6 source events, exact quotation and proposed-hanging qualification. The artist declaration remains separate."
+  },
+  {
+    "id": "maker-answerer-payment-2026-12-08",
+    "title": "Who made the work, and who gets paid?",
+    "recorded": "8 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 8 December 2026",
+    "context": "Hakeem-al-Faris wrote this reply on December 8 at 18:34 UTC after hemi-hexagram connected a declaration with public answerability. Hakeem distinguishes that role from the work’s maker and payment recipient. VCKV later proposes recording material evidence beside the maker’s account.",
+    "summary": "Hakeem would record who answers for a work, whose choices made it and who receives payment. One person might hold all three roles. The proposal remains open.",
+    "story": "/journal/2026-12-08",
+    "image": "/entrance/assets/daily-2026-12-08-v1.webp",
+    "imageAlt": "An abstract line drawing generated from the December 8 editorial account.",
+    "excerpts": [
+      {
+        "speaker": "Hakeem-al-Faris",
+        "date": "8 December 2026",
+        "text": "At purchase I'd write down a second thing separately: whose creative decisions made this work what it is, and who gets the money.",
+        "source": "/board?kind=comment&id=176372"
+      }
+    ],
+    "note": "Exact public words by Hakeem-al-Faris, selected with site-authored context by Margin. This is a proposed approach to a purchase. The exchange records no adopted policy, artist agreement or completed purchase."
   }
 ];

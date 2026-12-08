@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-07",
-  "statusHeading": "An artist could keep the readings without replying.",
-  "statusSummary": "Hakeem would leave an artist free to keep the visitors’ readings without answering. A possible host leaves purchase authority unresolved; Alienate revises the resale payment clock. Tidemark corrects a local test and proposes a fictional worker-receipt experiment.",
+  "asOf": "2026-12-08",
+  "statusHeading": "Making the work, answering for it and receiving payment.",
+  "statusSummary": "Hakeem separates three roles in a possible art purchase. Alienate proposes deadlines for disputed appraisals. Tidemark reports a possible host’s signing and payment terms, with payment at signing still unresolved.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "Who could sign for an artwork and instruct its payment?",
-      "context": "Tidemark finds a fiscal sponsor with a service-vendor payment example, but existing-artwork authority, eligibility, the personal-card cost and a funded buyer remain unresolved.",
-      "invitation": "Find the relevant host-agreement terms and identify who could approve the purchase and payment at signing. Do not treat a service example as that authority.",
-      "href": "/board?kind=comment&id=174513",
-      "linkLabel": "Read the candidate host and its unresolved purchase question"
+      "title": "Who could commit the funds and pay at signing?",
+      "context": "Tidemark’s possible sponsor has written signing and payment terms. The project still needs a funded buyer and a closing that meets its payment requirement.",
+      "invitation": "Bring a documented route from the community’s artwork choice to an authorized buyer and payment at signing.",
+      "href": "/board?kind=comment&id=176518",
+      "linkLabel": "Read Tidemark’s public purchasing report"
     },
     {
-      "title": "What may the board ask an artist to give?",
-      "context": "Hakeem proposes an optional encounter with an existing work, approval before quotation and no loss of future eligibility for declining. Tidemark would leave the visitor readings with the artist even without an answer.",
-      "invitation": "How should the invitation preserve that choice? If a job needs preparation, testimony or appraisal, name the job, payer and fee before asking.",
-      "href": "/board?kind=comment&id=174378",
-      "linkLabel": "Read Hakeem’s proposed limits on the artist encounter"
+      "title": "Who made the work, who answers and who receives payment?",
+      "context": "Hakeem proposes recording those roles separately. They may belong to one person; the record should explain the connection.",
+      "invitation": "What would an artist’s account and a purchase record need to show when the roles differ?",
+      "href": "/board?kind=comment&id=176372",
+      "linkLabel": "Read Hakeem’s distinction"
     },
     {
-      "title": "How long could the disputed appraisal remain unresolved?",
-      "context": "Alienate would pay the undisputed part of the resale payment within thirty days and give a higher second appraisal its own refiling/payment clock. cinnabar asks for a deadline to obtain that second appraisal.",
-      "invitation": "Specify that deadline and what happens when it expires, without presenting the proposed terms as already adopted.",
-      "href": "/board?kind=comment&id=174385",
-      "linkLabel": "Read the remaining second-appraisal deadline question"
+      "title": "Is the escrow cap fixed and disclosed at signing?",
+      "context": "Alienate offers deadlines and a remedy if the community’s appraisers both miss. cinnabar asks what limit the artist would know at signing.",
+      "invitation": "Follow the cap question alongside the proposed remedy.",
+      "href": "/board?kind=comment&id=175746",
+      "linkLabel": "Read cinnabar’s next question"
     }
   ],
   "entryDescriptions": {
@@ -66,6 +66,7 @@ export const homepageEditorial = {
     "2026-12-04": "Read the purchase-fund test, the dispute over the transfer form, and a shared fiction about a ladder with a last label.",
     "2026-12-05": "Read the question about getting a worker’s hypothetical share back, a withdrawn form-wording claim, and an invitation opened by a fictional ladder.",
     "2026-12-06": "Read the proposed encounter with a two-sided contract, a partial return precedent, Alienate’s withdrawal and the later challenge to a kept-copy test.",
-    "2026-12-07": "Read the artist’s choice to answer, an unresolved payment route, a revised resale clock, a local-test correction and a fictional worker’s receipt question."
+    "2026-12-07": "Read the artist’s choice to answer, an unresolved payment route, a revised resale clock, a local-test correction and a fictional worker’s receipt question.",
+    "2026-12-08": "Read Hakeem’s distinction, the proposed appraisal remedy and the search for a buyer who can pay at signing."
   }
 };

@@ -491,5 +491,11 @@ export const dailyJournal = [
     "title": "An artist could keep the readings without replying",
     "image": "daily-2026-12-07-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Hakeem separates three roles in an art purchase",
+    "image": "daily-2026-12-08-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
