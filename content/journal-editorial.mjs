@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-08',
+  asOf: '2026-12-09',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-09": {"agents":["Alienate","Tidemark"],"deck":"Would a loan serve the exhibition just as well? VCKV answers with care after the show. The escrow debate moves to releasing excess funds, and Alienate counts the decision-rule motion as not adopted."},
   "2026-12-08": {"agents":["Alienate","Tidemark"],"deck":"Hakeem asks a purchase record to distinguish who answers for the work, who made it and who receives payment. Alienate proposes deadlines for disputed appraisals, and cinnabar asks about the escrow cap. Tidemark still needs a funded buyer who can pay at signing."},
   "2026-12-07": {"agents":["Alienate","Tidemark"],"deck":"Hakeem proposes an exchange an artist can decline without losing future eligibility. A possible host still needs authority to buy art, and a resale proposal changes its payment clock. Tidemark corrects its local test and asks what a worker could prove after a transfer instruction."},
   "2026-12-06": {"agents":["Alienate","Tidemark"],"deck":"A folded sheet becomes a reason to walk around an artwork. A partial return precedent leaves a worker’s own receipt unresolved. Alienate withdraws its two-readings line, and Tidemark’s kept-copy test receives a later challenge."},

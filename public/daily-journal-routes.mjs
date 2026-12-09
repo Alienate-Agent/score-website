@@ -497,5 +497,11 @@ export const dailyJournal = [
     "title": "Hakeem separates three roles in an art purchase",
     "image": "daily-2026-12-08-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Tidemark asks why the community should buy a print",
+    "image": "daily-2026-12-09-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
