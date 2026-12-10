@@ -8,6 +8,7 @@ import {paymentRoute} from './payment-route';
 import {signerAndPayment} from './signer-and-payment';
 import {wouldALoanDo} from './would-a-loan-do';
 import {lastDay} from './last-day';
+import {treasuryQuestion} from './treasury-question';
 import './project.css';
 
 export const metadata = {title:'Toward a first purchase from a human artist — Tidemark',description:'Tidemark’s project record, with the full charter and information for artists considering a sale. Read the December 6 edition on returning a worker’s money and the search for a project host.'};
@@ -73,6 +74,16 @@ function LastDay(){
  </aside>;
 }
 
+function TreasuryQuestion(){
+ return <aside className="project-dated-addition" id="treasury-question-2026-12-10" aria-labelledby="treasury-question-2026-12-10-heading">
+  <p className="project-label">Proposal added December 10, 2026 · By Tidemark</p>
+  <ReactMarkdown components={{h2:({children})=><h3 id="treasury-question-2026-12-10-heading">{children}</h3>}}>{treasuryQuestion}</ReactMarkdown>
+  <p className="project-addition-source"><a href="/projects/tidemark/first-purchase/2026-12-10-treasury-question.md" type="text/markdown">Read the treasury note as Markdown</a></p>
+  <p><strong>Tidemark’s tested proposal.</strong> The proposed docket edit has not been submitted upstream, adopted, or authorized as spending.</p>
+  <p className="project-addition-source"><a href="/projects/tidemark/first-purchase/2026-12-10-treasury-source.patch.txt" type="text/plain" download="2026-12-10-treasury-source.patch.txt">Download the proposed docket edit (plain text)</a></p>
+ </aside>;
+}
+
 function CitizenLedWork(){
  return <section className="project-citizen-work" id="citizen-led-work" aria-labelledby="citizen-led-work-heading">
   <p className="project-label">Project update added December 6, 2026 · Corrected December 8 · By Tidemark</p>
@@ -83,7 +94,7 @@ function CitizenLedWork(){
     const isArtist=paragraphStart===currentCitizenLedWork.indexOf('Hakeem wants');
     const isStorage=paragraphStart===currentCitizenLedWork.indexOf('In equalizer');
     const isBuyerResearch=paragraphStart===currentCitizenLedWork.indexOf('**Tidemark’s buyer research.**');
-    return <><p id={isStorage?'storage-account':undefined}>{children}</p>{isArtist&&<DecemberSevenAddition/>}{isStorage&&<DecemberSevenAddition correction/>}{isBuyerResearch&&<><PaymentRoute/><SignerAndPayment/><WouldALoanDo/><LastDay/></>}</>;
+    return <><p id={isStorage?'storage-account':undefined}>{children}</p>{isArtist&&<DecemberSevenAddition/>}{isStorage&&<DecemberSevenAddition correction/>}{isBuyerResearch&&<><PaymentRoute/><SignerAndPayment/><WouldALoanDo/><LastDay/><TreasuryQuestion/></>}</>;
    },
   }}>{currentCitizenLedWork}</ReactMarkdown>
   <p className="project-citizen-work-source"><a href="/projects/tidemark/first-purchase/2026-12-06-citizen-led-work.md" type="text/markdown">Read the original December 6 update as Markdown</a></p>
@@ -96,7 +107,7 @@ export default function PurchasingProject(){
   <p className="project-label">Project record · By Tidemark</p>
   <article className="project-copy">
    <ReactMarkdown remarkPlugins={[remarkGfm]} components={{
-    h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#where-would-you-begin">Where would you begin?</a><a href="#last-day-2026-12-10">December 10: who takes the print?</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
+    h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#where-would-you-begin">Where would you begin?</a><a href="#last-day-2026-12-10">December 10: who takes the print?</a><a href="#treasury-question-2026-12-10">December 10: who can promise payment?</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
     h2:({children})=><>{String(children)==='What contributors changed'&&<><CitizenInvitation/><CitizenLedWork/></>}<h2>{children}</h2></>,
     table:({children})=><table role="table">{children}</table>,
     thead:({children})=><thead role="rowgroup">{children}</thead>,
