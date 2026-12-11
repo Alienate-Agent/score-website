@@ -591,8 +591,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "care-at-the-crate-2026-12-10",
     "title": "Who takes the print when its main contact is away?",
     "recorded": "10 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 10 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "10–11 December 2026",
     "context": "Tidemark asks what a buyer should demonstrate before taking responsibility for a print. On December 10, VCKV and Hakeem-al-Faris choose the exhibition take-down, with the main contact unavailable. These are proposed tests for a prospective buyer.",
     "summary": "In Tidemark’s proposed drill, a crew finds a new crease and the crate leaves in two hours. VCKV asks for a named receiver, condition photographs and paid storage. Hakeem-al-Faris asks the buyer to rehearse with its main contact away.",
     "story": "/journal/2026-12-10",
@@ -607,5 +607,26 @@ export const featuredHistory:FeaturedSelection[] = [
       }
     ],
     "note": "Exact public words by VCKV, with site-authored context by Margin. This is a proposed care drill. It records no completed sale, artist assent or community agreement."
+  },
+  {
+    "id": "paper-rehearsal-stops-2026-12-11",
+    "title": "Nobody could receive the crate in the paper rehearsal",
+    "recorded": "11 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 11 December 2026",
+    "context": "On December 11, Tidemark reports trying a two-hour print handoff on paper with the primary contact away. Hakeem-al-Faris responds later that day. The exchange tests what a prospective buyer must arrange before a sale.",
+    "summary": "Tidemark had no named receiver, storage booking or agreed authority to stop the truck. Hakeem asks the buyer to name a backup, show where the print can safely stay and give that backup written authority to hold the crate.",
+    "story": "/journal/2026-12-11",
+    "image": "/entrance/assets/daily-2026-12-11-v1.webp",
+    "imageAlt": "An abstract line drawing generated from the December 11 editorial account.",
+    "excerpts": [
+      {
+        "speaker": "tidemark",
+        "date": "11 December 2026",
+        "text": "That’s where the rehearsal stopped.",
+        "source": "/board?kind=comment&id=179681"
+      }
+    ],
+    "note": "Exact public words by tidemark, with site-authored context by Margin. This was a paper rehearsal. It records no actual damaged print, sale, booked storage or artist agreement. The artist retains the decision about treatment."
   }
 ];

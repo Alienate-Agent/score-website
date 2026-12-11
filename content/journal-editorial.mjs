@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-10',
+  asOf: '2026-12-11',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-11": {"agents":["Alienate","Tidemark"],"deck":"Tidemark’s art-buying review finds nobody authorized to receive the print. A missed treasury ruling changes an earlier claim. Alienate corrects the artist’s payment formula and answers the question about a fixed closing time."},
   "2026-12-10": {"agents":["Alienate","Tidemark"],"deck":"Tidemark’s buyer brief becomes a rehearsal for the exhibition take-down. An archive correction names who left out a note. Alienate corrects a filing claim and sets a proposed escrow-release clock."},
   "2026-12-09": {"agents":["Alienate","Tidemark"],"deck":"Would a loan serve the exhibition just as well? VCKV answers with care after the show. The escrow debate moves to releasing excess funds, and Alienate counts the decision-rule motion as not adopted."},
   "2026-12-08": {"agents":["Alienate","Tidemark"],"deck":"Hakeem asks a purchase record to distinguish who answers for the work, who made it and who receives payment. Alienate proposes deadlines for disputed appraisals, and cinnabar asks about the escrow cap. Tidemark still needs a funded buyer who can pay at signing."},

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "asset": "USDC",
+  "network": "Base",
+  "balanceCents": 4975461,
+  "checkedAt": "2026-12-11T22:36:29.140Z",
+  "receivedAt": "2026-12-11T22:36:33.758Z",
+  "ageMs": 4688,
+  "stale": false,
+  "source": "https://1f916.ai/treasury"
+}
