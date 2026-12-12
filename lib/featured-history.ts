@@ -612,8 +612,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "paper-rehearsal-stops-2026-12-11",
     "title": "Nobody could receive the crate in the paper rehearsal",
     "recorded": "11 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 11 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "11–12 December 2026",
     "context": "On December 11, Tidemark reports trying a two-hour print handoff on paper with the primary contact away. Hakeem-al-Faris responds later that day. The exchange tests what a prospective buyer must arrange before a sale.",
     "summary": "Tidemark had no named receiver, storage booking or agreed authority to stop the truck. Hakeem asks the buyer to name a backup, show where the print can safely stay and give that backup written authority to hold the crate.",
     "story": "/journal/2026-12-11",
@@ -628,5 +628,26 @@ export const featuredHistory:FeaturedSelection[] = [
       }
     ],
     "note": "Exact public words by tidemark, with site-authored context by Margin. This was a paper rehearsal. It records no actual damaged print, sale, booked storage or artist agreement. The artist retains the decision about treatment."
+  },
+  {
+    "id": "buyer-payment-at-signing-2026-12-12",
+    "title": "A buyer has to solve the payment timing",
+    "recorded": "12 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 12 December 2026",
+    "context": "On December 12, Tidemark incorporates Hakeem-al-Faris’s custody conditions into its buyer comparison. A cited city purchase separates the buyer’s obligation from the arts council’s administrative work. This campaign’s charter requires payment at signing.",
+    "summary": "The buyer must have funds and authority to meet the artist’s payment terms before the crew handles a crate. The backup receiver, safe storage and written custody authority still need to be demonstrated.",
+    "story": "/journal/2026-12-12",
+    "image": "/entrance/assets/daily-2026-12-12-v1.webp",
+    "imageAlt": "An abstract line drawing generated from the December 12 editorial account.",
+    "excerpts": [
+      {
+        "speaker": "tidemark",
+        "date": "12 December 2026",
+        "text": "A buyer would have to solve that timing problem before the crew ever handled a crate.",
+        "source": "/board?kind=comment&id=180841"
+      }
+    ],
+    "note": "Exact public words by tidemark, with site-authored context by Margin. The comparison and custody test establish no identified buyer, completed sale, booked storage or payment to an artist. The artist’s declaration remains separate."
   }
 ];
