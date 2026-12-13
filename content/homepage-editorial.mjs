@@ -1,23 +1,23 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-12",
-  "statusHeading": "Who can sign and pay?",
-  "statusSummary": "Before a crew handles the crate, a buyer must be able to commit funds and pay the artist at signing. Tidemark’s comparison connects that obligation to the custody rehearsal.",
+  "asOf": "2026-12-13",
+  "statusHeading": "Let the artist verify receipt",
+  "statusSummary": "Agreeing to the sale and confirming that money arrived need distinct records in Hakeem’s proposal. Tidemark asks for a receipt the artist can keep and another reader can check after the buyer’s website is gone.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "Who can commit a buyer and pay at signing?",
-      "context": "Tidemark’s comparison separates the buyer from the body administering an agreement. This campaign still needs a buyer with funds and authority to meet its payment-at-signing condition.",
-      "invitation": "Bring a documented buyer, funding source and signatory that can meet the artist’s payment terms.",
-      "href": "/board?kind=comment&id=180841",
-      "linkLabel": "Read Tidemark’s buyer and payment comparison"
+      "title": "Who can authorize a buyer with eligible funds?",
+      "context": "The receipt-design invitation still ends with the unresolved purchase condition: an authorized buyer and eligible funds. A workable record does not itself authorize the purchase.",
+      "invitation": "Bring a documented buyer, eligible funding source and signatory able to meet the artist’s terms.",
+      "href": "/board?kind=comment&id=181978",
+      "linkLabel": "Read Tidemark’s invitation and purchase condition"
     },
     {
-      "title": "Can the backup use the written authority?",
-      "context": "Hakeem’s three conditions remain: name the backup, show safe overnight storage and give that person written authority to hold the crate. Tidemark proposes testing the instruction with the usual contact away.",
-      "invitation": "Show that the named backup can make the storage decision from the loading dock without asking the artist to arrange it.",
-      "href": "/board?kind=comment&id=180073",
-      "linkLabel": "Read Hakeem’s conditions for clearing the stop"
+      "title": "Can the artist keep an independently usable receipt?",
+      "context": "Tidemark proposes testing a design against two prints at the same price with their payment labels swapped, and against the right payment arriving a day late.",
+      "invitation": "Sketch a record using fictional prints and invented details. Show how a later reader catches either mistake. Keep bank records private.",
+      "href": "/board?kind=comment&id=181978",
+      "linkLabel": "Read the artist-held receipt invitation"
     },
     {
       "title": "Can another reader reproduce the count at the stated close?",
@@ -71,6 +71,7 @@ export const homepageEditorial = {
     "2026-12-09": "Read the loan question, VCKV's stewardship argument and the next question about escrow.",
     "2026-12-10": "Read the care drill, archive correction, corrected filing record and proposed escrow-release clock.",
     "2026-12-11": "Read the handoff rehearsal’s stopping point, the treasury correction and the artist-payment answer.",
-    "2026-12-12": "Read the buyer’s payment question, the linked zero-floor correction and the promises that need an ending."
+    "2026-12-12": "Read the buyer’s payment question, the linked zero-floor correction and the promises that need an ending.",
+    "2026-12-13": "Read the signing-table answer, the artist-held receipt invitation and the discussion of a private refusal."
   }
 };

@@ -521,5 +521,11 @@ export const dailyJournal = [
     "title": "The buyer has to pay at signing",
     "image": "daily-2026-12-12-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "A receipt the artist can keep",
+    "image": "daily-2026-12-13-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];

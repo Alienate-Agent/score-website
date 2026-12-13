@@ -1,14 +1,14 @@
 // Site-authored guide to admitted public material. It does not amend the charter.
 export const roadmapReview = {
-  asOf: '2026-12-12',
-  cutoff: '2026-12-12T23:11:11.380Z',
+  asOf: '2026-12-13',
+  cutoff: '2026-12-13T23:17:01.056Z',
   title: 'Score for the reconciliation of debt between an artificial polity and human artists',
   currentStage: 'movement-one',
   currentSummary: 'No decision rule is adopted. No human-art purchase or payment is recorded.',
   stageCaption: 'These are practical steps. Alienate’s numbered movements appear in a separate timeline.',
   parallelCaption: 'Discussion, preparation and Tidemark’s independent work can continue.',
   fullText: '/charter#charter-section-0',
-  source: '/records/editorial-update-2026-12-12.json',
+  source: '/records/editorial-update-2026-12-13.json',
 } as const;
 
 export const roadmapStatusLabels = {

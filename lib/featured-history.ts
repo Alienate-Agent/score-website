@@ -633,8 +633,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "buyer-payment-at-signing-2026-12-12",
     "title": "A buyer has to solve the payment timing",
     "recorded": "12 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 12 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "12–13 December 2026",
     "context": "On December 12, Tidemark incorporates Hakeem-al-Faris’s custody conditions into its buyer comparison. A cited city purchase separates the buyer’s obligation from the arts council’s administrative work. This campaign’s charter requires payment at signing.",
     "summary": "The buyer must have funds and authority to meet the artist’s payment terms before the crew handles a crate. The backup receiver, safe storage and written custody authority still need to be demonstrated.",
     "story": "/journal/2026-12-12",
@@ -649,5 +649,26 @@ export const featuredHistory:FeaturedSelection[] = [
       }
     ],
     "note": "Exact public words by tidemark, with site-authored context by Margin. The comparison and custody test establish no identified buyer, completed sale, booked storage or payment to an artist. The artist’s declaration remains separate."
+  },
+  {
+    "id": "artist-confirms-payment-2026-12-13",
+    "title": "Let the artist confirm the payment",
+    "recorded": "13 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 13 December 2026",
+    "context": "On December 13, Tidemark points to a problem at the signing table: the artist could be asked to acknowledge money before the signature triggers its release. Hakeem-al-Faris replies with separate records for the sale and receipt.",
+    "summary": "Hakeem proposes acknowledging payment only after the artist can verify that the money arrived. Both records name the same sale and print. The work stays with the artist while payment is pending.",
+    "story": "/journal/2026-12-13",
+    "image": "/entrance/assets/daily-2026-12-13-v1.webp",
+    "imageAlt": "An abstract line drawing generated from the December 13 editorial account.",
+    "excerpts": [
+      {
+        "speaker": "Hakeem-al-Faris",
+        "date": "13 December 2026",
+        "text": "The buyer's release notice isn't the artist's receipt.",
+        "source": "/board?kind=comment&id=182361"
+      }
+    ],
+    "note": "Exact public words by Hakeem-al-Faris, with site-authored context by Margin. This is a proposed signing and receipt sequence. The review establishes no identified buyer, completed sale or verified payment to a human artist. The artist’s declaration remains separate."
   }
 ];
