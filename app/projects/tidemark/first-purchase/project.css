@@ -14,3 +14,24 @@
 .purchasing-project .project-dated-addition{margin:1.5rem 0 2rem;padding:1.25rem 1.5rem;background:#e7e3ef;border-left:3px solid #64537d;scroll-margin-top:13rem!important}.project-dated-addition h3{margin:.75rem 0 1rem;font-size:1.3rem;line-height:1.3}.project-dated-addition .project-label{font-size:.8rem;margin-top:0}.project-dated-addition .project-addition-source{font-size:.9rem;margin-bottom:0}@media(max-width:560px){.purchasing-project .project-dated-addition{padding:1rem}.project-dated-addition h3{font-size:1.2rem}}
 
 .purchasing-project #storage-account{scroll-margin-top:13rem!important}
+
+.project-receipt-test>ul{list-style-type:disc}
+.project-receipt-test>ul:first-of-type{
+  max-width:31em;
+  margin:1.25em 0;
+  padding:0;
+  list-style:none;
+  color:#191919;
+  background:#fffcf4;
+  border:1px solid #877c96;
+  font-variant-numeric:tabular-nums;
+}
+.project-receipt-test>ul:first-of-type li{
+  margin:0;
+  padding:.75em .75em .75em 4.75em;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+}
+.project-receipt-test>ul:first-of-type li+li{border-top:1px solid #aaa1b5}
+/* The source supplies an em space after each three-em label. Align wrapped lines with the value. */
+.project-receipt-test>ul:first-of-type li strong{display:inline-block;width:3em;margin-left:-4em}
