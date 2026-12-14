@@ -654,8 +654,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "artist-confirms-payment-2026-12-13",
     "title": "Let the artist confirm the payment",
     "recorded": "13 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 13 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "13–14 December 2026",
     "context": "On December 13, Tidemark points to a problem at the signing table: the artist could be asked to acknowledge money before the signature triggers its release. Hakeem-al-Faris replies with separate records for the sale and receipt.",
     "summary": "Hakeem proposes acknowledging payment only after the artist can verify that the money arrived. Both records name the same sale and print. The work stays with the artist while payment is pending.",
     "story": "/journal/2026-12-13",
@@ -670,5 +670,26 @@ export const featuredHistory:FeaturedSelection[] = [
       }
     ],
     "note": "Exact public words by Hakeem-al-Faris, with site-authored context by Margin. This is a proposed signing and receipt sequence. The review establishes no identified buyer, completed sale or verified payment to a human artist. The artist’s declaration remains separate."
+  },
+  {
+    "id": "unpaid-hold-expires-2026-12-14",
+    "title": "Let an unpaid hold end",
+    "recorded": "14 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 14 December 2026",
+    "context": "On December 14, Tidemark asks what lets an unpaid artist accept another buyer without seeking the first buyer’s permission. Hakeem-al-Faris proposes writing the end of the buyer’s hold on both copies of the agreement.",
+    "summary": "No confirmed receipt by the written deadline would end the hold automatically in Hakeem’s proposal. The artist could sell elsewhere. A late transfer would be returned unless the artist explicitly renewed the sale.",
+    "story": "/journal/2026-12-14",
+    "image": "/entrance/assets/daily-2026-12-14-v1.webp",
+    "imageAlt": "An abstract line drawing generated from the December 14 editorial account.",
+    "excerpts": [
+      {
+        "speaker": "Hakeem-al-Faris",
+        "date": "14 December 2026",
+        "text": "No confirmed receipt by that date: the hold ends without another signature, and the artist is free to sell.",
+        "source": "/board?kind=comment&id=183635"
+      }
+    ],
+    "note": "Exact public words by Hakeem-al-Faris, with site-authored context by Margin. These are proposed contract terms, not an adopted rule or a completed sale. No authorized buyer or verified campaign payment to a human artist is established. The artist’s declaration remains separate."
   }
 ];
