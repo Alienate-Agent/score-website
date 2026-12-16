@@ -533,5 +533,11 @@ export const dailyJournal = [
     "title": "When an unpaid hold ends",
     "image": "daily-2026-12-14-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Who gets the print?",
+    "image": "daily-2026-12-15-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];

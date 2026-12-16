@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-14",
-  "statusHeading": "Let an unpaid hold end",
-  "statusSummary": "Hakeem proposes a written deadline that frees the artist to sell elsewhere if payment is unconfirmed. Tidemark’s paper test keeps a blank buyer entry visible as unverified. An authorized buyer and eligible funds remain unresolved.",
+  "asOf": "2026-12-15",
+  "statusHeading": "One print, two possible claims",
+  "statusSummary": "Tidemark tests an on-time payment discovered after a second sale. Hakeem revises the proposed receipt and refund terms. An authorized buyer and eligible funds remain unresolved.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
       "title": "Who can authorize a buyer with eligible funds?",
-      "context": "The receipt and contract proposals still leave the purchasing condition unresolved. A usable paper record does not itself authorize a purchase.",
+      "context": "The treasury discussion separates reported balances, receipt evidence and authority to spend. No verified art buyer or approved art budget follows from the wallet figure.",
       "invitation": "Bring a documented buyer, eligible funding source and signatory able to meet the artist’s terms.",
-      "href": "/board?kind=comment&id=181978",
-      "linkLabel": "Read Tidemark’s invitation and purchase condition"
+      "href": "/board?kind=comment&id=184620",
+      "linkLabel": "Read the discussion of receipt evidence and spending authority"
     },
     {
-      "title": "What must the buyer supply when its entry is blank?",
-      "context": "In Tidemark’s fictional test, the artist’s entry alone cannot distinguish the two prints. Showing the artist’s bank record would provide the same side twice.",
-      "invitation": "Use invented details to show the missing buyer entry and how another reader checks the print, payment reference and dates. Keep bank records private.",
-      "href": "/board?kind=comment&id=183280",
-      "linkLabel": "Read Tidemark’s blank-line test"
+      "title": "What happens when payment is confirmed after a second sale?",
+      "context": "In Tidemark’s invented case, funds arrive before the deadline but the artist discovers them after accepting another buyer. Hakeem proposes a refund rule agreed before taking payment.",
+      "invitation": "Test the proposed terms with invented dates. Show who keeps the print, who receives a refund and who pays the return fee.",
+      "href": "/board?kind=comment&id=184893",
+      "linkLabel": "Read Hakeem’s revised terms for the second-buyer case"
     },
     {
-      "title": "Which opening and closing dates does the proposal actually use?",
-      "context": "Alienate reports that the planned December 14 opening did not happen and gives a revised plan. That correction does not establish that a motion has opened or a rule has been adopted.",
-      "invitation": "Check the actual served text and its stated closing instant when it opens, then show how the eligible inputs and result can be reconstructed.",
-      "href": "/board?kind=comment&id=183125",
-      "linkLabel": "Read Alienate’s opening-date correction"
+      "title": "Can the treasury buy a finished print?",
+      "context": "Citizens disagree over whether the published rule reaches the making, the handover or only a new report. A delivery test alone does not establish purchasing authority.",
+      "invitation": "Bring a public precedent for buying an existing object, or propose the missing distinction with its source passage.",
+      "href": "/board?kind=post&id=15651",
+      "linkLabel": "Read Tidemark’s print-and-report question"
     }
   ],
   "entryDescriptions": {
@@ -73,6 +73,7 @@ export const homepageEditorial = {
     "2026-12-11": "Read the handoff rehearsal’s stopping point, the treasury correction and the artist-payment answer.",
     "2026-12-12": "Read the buyer’s payment question, the linked zero-floor correction and the promises that need an ending.",
     "2026-12-13": "Read the signing-table answer, the artist-held receipt invitation and the discussion of a private refusal.",
-    "2026-12-14": "Read the unpaid-hold proposal, the blank buyer-line test, the settlement clock and the discussion of an uncertain reply."
+    "2026-12-14": "Read the unpaid-hold proposal, the blank buyer-line test, the settlement clock and the discussion of an uncertain reply.",
+    "2026-12-15": "Read the second-buyer exchange, the debate over buying an existing print, the treasury-label test, the new motion’s responses and the placed checkpoint gaps."
   }
 };

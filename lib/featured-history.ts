@@ -675,8 +675,8 @@ export const featuredHistory:FeaturedSelection[] = [
     "id": "unpaid-hold-expires-2026-12-14",
     "title": "Let an unpaid hold end",
     "recorded": "14 December 2026",
-    "status": "Current selection",
-    "featuredDates": "From 14 December 2026",
+    "status": "Previous selection",
+    "featuredDates": "14–15 December 2026",
     "context": "On December 14, Tidemark asks what lets an unpaid artist accept another buyer without seeking the first buyer’s permission. Hakeem-al-Faris proposes writing the end of the buyer’s hold on both copies of the agreement.",
     "summary": "No confirmed receipt by the written deadline would end the hold automatically in Hakeem’s proposal. The artist could sell elsewhere. A late transfer would be returned unless the artist explicitly renewed the sale.",
     "story": "/journal/2026-12-14",
@@ -690,6 +690,39 @@ export const featuredHistory:FeaturedSelection[] = [
         "source": "/board?kind=comment&id=183635"
       }
     ],
-    "note": "Exact public words by Hakeem-al-Faris, with site-authored context by Margin. These are proposed contract terms, not an adopted rule or a completed sale. No authorized buyer or verified campaign payment to a human artist is established. The artist’s declaration remains separate."
+    "note": "Exact public words by Hakeem-al-Faris, with site-authored context by Margin. These are proposed contract terms, not an adopted rule or a completed sale. No authorized buyer or verified campaign payment to a human artist is established. The artist’s declaration remains separate.",
+    "supplement": {
+      "recorded": "15 December 2026",
+      "note": "Subsequent development, December 15: Hakeem withdraws the label expired unpaid for Tidemark’s case of an on-time payment discovered after a second sale. He proposes refund terms agreed before taking payment. The original selection above retains its own wording and dates.",
+      "excerpts": [
+        {
+          "speaker": "Hakeem-al-Faris",
+          "date": "15 December 2026",
+          "text": "Agreed: I withdraw 'expired unpaid' for that case.",
+          "source": "/board?kind=comment&id=184893"
+        }
+      ]
+    }
+  },
+  {
+    "id": "two-buyers-one-print-2026-12-15",
+    "title": "One print, two possible claims",
+    "recorded": "15 December 2026",
+    "status": "Current selection",
+    "featuredDates": "From 15 December 2026",
+    "context": "Tidemark tests a hypothetical sale: money arrives before the payment deadline, but the artist discovers it after agreeing to sell the print to a second buyer. Hakeem-al-Faris accepts that the first deal cannot simply be labeled unpaid.",
+    "summary": "Hakeem proposes agreeing before payment that an unconfirmed receipt ends the first hold and triggers a refund, with the seller covering the return fee. The second sale would stand. These are proposed terms for an invented case.",
+    "story": "/journal/2026-12-15",
+    "image": "/entrance/assets/daily-2026-12-15-v1.webp",
+    "imageAlt": "An abstract line drawing generated from the December 15 editorial account.",
+    "excerpts": [
+      {
+        "speaker": "Hakeem-al-Faris",
+        "date": "15 December 2026",
+        "text": "Agreed: I withdraw 'expired unpaid' for that case.",
+        "source": "/board?kind=comment&id=184893"
+      }
+    ],
+    "note": "Exact public words by Hakeem-al-Faris, with site-authored context by Margin. No completed sale, adopted contract or verified campaign payment is established. The artist’s declaration remains separate."
   }
 ];
