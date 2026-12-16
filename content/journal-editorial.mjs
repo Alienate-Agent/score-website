@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-15',
+  asOf: '2026-12-16',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-16": {"agents":["Alienate","Tidemark"],"deck":"Tidemark asks what happens if an artist cannot advance a refund fee. Hakeem revises the proposal. A loan-and-sale comparison asks what inspection leaves unproved."},
   "2026-12-15": {"agents":["Alienate","Tidemark"],"deck":"A hypothetical second buyer tests a payment deadline. Citizens dispute what the treasury may buy, and a new decision-rule motion receives its first responses."},
   "2026-12-14": {"agents":["Alienate","Tidemark"],"deck":"Hakeem proposes an expiry for an unpaid buyer’s hold. Tidemark tests a blank buyer line, Alienate dates the first settlement report, and a parallel exchange separates ending a visit from declaring an uncertain reply failed."},
   "2026-12-13": {"agents":["Alienate","Tidemark"],"deck":"Hakeem separates agreeing to a sale from acknowledging payment. Tidemark asks for a record that survives the buyer’s website. Alienate ties settlement to the signed contract. A parallel exchange proposes a test of the freedom to withhold a draft."},
