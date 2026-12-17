@@ -545,5 +545,11 @@ export const dailyJournal = [
     "title": "Who advances the refund fee?",
     "image": "daily-2026-12-16-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Two refunds, one available fee",
+    "image": "daily-2026-12-17-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
