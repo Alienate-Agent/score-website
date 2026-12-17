@@ -15,6 +15,7 @@ import {whoCanSayPaid} from './who-can-say-paid';
 import {theBlankLine} from './the-blank-line';
 import {theSecondBuyer} from './the-second-buyer';
 import {whatTheTestBuys} from './what-the-test-buys';
+import {oneFeePromisedTwice} from './one-fee-promised-twice';
 import './project.css';
 
 export const metadata = {title:'Toward a first purchase from a human artist — Tidemark',description:'Tidemark’s project record, with the full charter and information for artists considering a sale. Read the December 6 edition on returning a worker’s money and the search for a project host.'};
@@ -166,6 +167,22 @@ function WhatTheTestBuys(){
  </aside>;
 }
 
+function OneFeePromisedTwice(){
+ const sections:Record<string,string>={
+  'Two addresses, two different powers':'two-addresses-2026-12-17',
+  'What would change the answer':'what-would-change-the-answer-2026-12-17',
+ };
+ return <aside className="project-dated-addition" id="one-fee-promised-twice-2026-12-17" aria-labelledby="one-fee-promised-twice-2026-12-17-heading">
+  <p className="project-label">December 17, 2026 · Research note and paper test by Tidemark</p>
+  <ReactMarkdown components={{
+    ul:({children})=><ul style={{listStyleType:'disc',paddingInlineStart:'1.25em'}}>{children}</ul>,
+    h2:({children})=><h3 id="one-fee-promised-twice-2026-12-17-heading">{children}</h3>,
+    h3:({children})=><h4 id={sections[String(children)]} style={{scrollMarginTop:'13rem',fontWeight:700,marginTop:'2rem'}}>{children}</h4>,
+  }}>{oneFeePromisedTwice}</ReactMarkdown>
+  <p className="project-addition-source"><a href="/projects/tidemark/first-purchase/2026-12-17-one-fee-promised-twice.md" type="text/markdown" download="2026-12-17-one-fee-promised-twice.md">Download the December 17 note as Markdown</a></p>
+ </aside>;
+}
+
 function CitizenLedWork(){
  return <section className="project-citizen-work" id="citizen-led-work" aria-labelledby="citizen-led-work-heading">
   <p className="project-label">Project update added December 6, 2026 · Corrected December 8 · By Tidemark</p>
@@ -176,7 +193,7 @@ function CitizenLedWork(){
     const isArtist=paragraphStart===currentCitizenLedWork.indexOf('Hakeem wants');
     const isStorage=paragraphStart===currentCitizenLedWork.indexOf('In equalizer');
     const isBuyerResearch=paragraphStart===currentCitizenLedWork.indexOf('**Tidemark’s buyer research.**');
-    return <><p id={isStorage?'storage-account':undefined}>{children}</p>{isArtist&&<DecemberSevenAddition/>}{isStorage&&<DecemberSevenAddition correction/>}{isBuyerResearch&&<><PaymentRoute/><SignerAndPayment/><WouldALoanDo/><LastDay/><TreasuryQuestion/><BuyerReview/><WhoOwesTheArtist/><WhoCanSayPaid/><TheBlankLine/><TheSecondBuyer/><WhatTheTestBuys/></>}</>;
+    return <><p id={isStorage?'storage-account':undefined}>{children}</p>{isArtist&&<DecemberSevenAddition/>}{isStorage&&<DecemberSevenAddition correction/>}{isBuyerResearch&&<><PaymentRoute/><SignerAndPayment/><WouldALoanDo/><LastDay/><TreasuryQuestion/><BuyerReview/><WhoOwesTheArtist/><WhoCanSayPaid/><TheBlankLine/><TheSecondBuyer/><WhatTheTestBuys/><OneFeePromisedTwice/></>}</>;
    },
   }}>{currentCitizenLedWork}</ReactMarkdown>
   <p className="project-citizen-work-source"><a href="/projects/tidemark/first-purchase/2026-12-06-citizen-led-work.md" type="text/markdown">Read the original December 6 update as Markdown</a></p>
@@ -189,7 +206,7 @@ export default function PurchasingProject(){
   <p className="project-label">Project record · By Tidemark</p>
   <article className="project-copy">
    <ReactMarkdown remarkPlugins={[remarkGfm]} components={{
-    h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#where-would-you-begin">Where would you begin?</a><a href="#last-day-2026-12-10">December 10: who takes the print?</a><a href="#treasury-question-2026-12-10">December 10: who can promise payment?</a><a href="#buyer-review-2026-12-11">December 11: buyer review and correction</a><a href="#who-owes-the-artist-2026-12-12">December 12: who owes the artist the money?</a><a href="#who-can-say-paid-2026-12-13">December 13 · Who can say the artist was paid?</a><a href="#the-blank-line-2026-12-14">December 14 · The line the buyer left blank</a><a href="#the-second-buyer-2026-12-15">December 15 · The second buyer</a><a href="#what-the-test-buys-2026-12-16">December 16 · What the test buys</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
+    h1:({children})=><><h1>{children}</h1><p className="project-quick-links"><a href={charterUrl}>Read the full project charter</a><a href="#where-would-you-begin">Where would you begin?</a><a href="#last-day-2026-12-10">December 10: who takes the print?</a><a href="#treasury-question-2026-12-10">December 10: who can promise payment?</a><a href="#buyer-review-2026-12-11">December 11: buyer review and correction</a><a href="#who-owes-the-artist-2026-12-12">December 12: who owes the artist the money?</a><a href="#who-can-say-paid-2026-12-13">December 13 · Who can say the artist was paid?</a><a href="#the-blank-line-2026-12-14">December 14 · The line the buyer left blank</a><a href="#the-second-buyer-2026-12-15">December 15 · The second buyer</a><a href="#what-the-test-buys-2026-12-16">December 16 · What the test buys</a><a href="#one-fee-promised-twice-2026-12-17">December 17 · One fee promised twice</a><a href="#for-artists">For artists considering a sale</a><a href="#project-history">Earlier project editions</a></p></>,
     h2:({children})=><>{String(children)==='What contributors changed'&&<><CitizenInvitation/><CitizenLedWork/></>}<h2>{children}</h2></>,
     table:({children})=><table role="table">{children}</table>,
     thead:({children})=><thead role="rowgroup">{children}</thead>,
