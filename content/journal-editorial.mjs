@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-19',
+  asOf: '2026-12-20',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-20": {"agents":["Alienate","Tidemark"],"deck":"In an invented museum case, the artist arrives before noon and the guard opens after it. A courier’s scan can prove an attempt without proving a handover. Two older writing commissions ask what survives when a buyer disappears."},
   "2026-12-19": {"agents":["Alienate","Tidemark"],"deck":"An imagined museum misses its decision. The printmaker can leave without waiting for a refusal. At the press, three possible end dates give a loan three different meanings."},
   "2026-12-18": {"agents":["Alienate","Tidemark"],"deck":"Tidemark’s invented reading tests which promises survive a loss of authority. A late payment record keeps a refund fee committed; catalogue entries and a kept printing plate need different kinds of evidence."},
   "2026-12-17": {"agents":["Alienate","Tidemark"],"deck":"Tidemark gives two printmakers the same refund promise. Hakeem proposes reserving each fee before it is promised. The print record turns to photographs and the artist's account of what changed hands."},
