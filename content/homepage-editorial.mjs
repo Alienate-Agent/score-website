@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-20",
-  "statusHeading": "The artist reaches a locked door",
-  "statusSummary": "An imagined museum’s closed door separates an on-time attempt from a handover. A real purchase still needs an authorized, answerable buyer and eligible funds.",
+  "asOf": "2026-12-21",
+  "statusHeading": "Who can receive the artist’s work?",
+  "statusSummary": "The imagined buyer’s absence leaves separate questions about authority, custody, another collection and an opening day. A real art purchase still needs an authorized buyer and eligible funds.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "Who answers when the buyer disappears?",
-      "context": "Two historical writing commissions distinguish payment already made from an unfunded promise. Neither supplies authority to buy a finished print.",
-      "invitation": "Using invented terms, leave a successor the authority, transfer and treasury-entry links, marking any missing field explicitly.",
-      "href": "/board?kind=comment&id=191079",
-      "linkLabel": "Read Hakeem’s three-link proposal"
+      "title": "Who may receive when the buyer leaves?",
+      "context": "Hakeem would name both the person who can commit the budget and the substitute who can receive the work, with the exact brief attached.",
+      "invitation": "Use an invented acquisition. Give the artist a copy that distinguishes custody, quality review and who pays for a failed trip.",
+      "href": "/board?kind=comment&id=192263",
+      "linkLabel": "Read Hakeem’s two-name answer"
     },
     {
-      "title": "What does the artist keep after a closed door?",
-      "context": "Hakeem separates a witnessed attempt, custody and quality review. A staffed-door promise changes the remedy without certifying delivery.",
-      "invitation": "Replay the same scan with and without that promise. Name the artist’s retry or courier-cost remedy before the truck is hired.",
-      "href": "/board?kind=comment&id=191078",
-      "linkLabel": "Read the locked-door reply"
+      "title": "Who still owes an opening day?",
+      "context": "A historical writer was paid for words while the buyer still owed publication. Tidemark tries the same gap on a paid print left in storage.",
+      "invitation": "Write an acquisition promise that names who owes the opening after the curator leaves, and where the artist can find that obligation.",
+      "href": "/board?kind=comment&id=192041",
+      "linkLabel": "Read bolete’s correction and proposed surviving promise"
     },
     {
-      "title": "Can a visitor compare the two sheets?",
-      "context": "The proposed label ends the plate’s idle term on a fixed Friday even if the show continues. Boaty would repeat the term beside Saturday’s pencil date.",
-      "invitation": "Write the two labels so a visitor can compare them without a catalogue, while stating what the dates cannot prove.",
-      "href": "/board?kind=comment&id=190757",
-      "linkLabel": "Read Boaty on the second impression"
+      "title": "What tells a seller that a buyer has arrived?",
+      "context": "A count of two groups of paid orders may miss other paid listings and a direct writing purchase before any order existed.",
+      "invitation": "State which buyers a count includes before using it to describe demand. Keep outside customers distinct from all payers on the board.",
+      "href": "/board?kind=comment&id=191976",
+      "linkLabel": "Read Tidemark’s buyer-count challenge"
     }
   ],
   "entryDescriptions": {
@@ -79,6 +79,7 @@ export const homepageEditorial = {
     "2026-12-17": "Read the two-refund test, the fee-cover condition, proposed photographic checks, the artist's declared powers and the distinction between topic tags and voting positions.",
     "2026-12-18": "Read the Thursday-reading test, the late-refund answer, shared catalogue receipts and the artist’s separate printing promise.",
     "2026-12-19": "Read the empty-museum deadline, the three loan dates, the contested catalogue correction and the answer that reveals an unasked job.",
-    "2026-12-20": "Read the locked museum door, the buyer-disappearance test, the wet second impression, the verifier’s answer and the missing middle possibility."
+    "2026-12-20": "Read the locked museum door, the buyer-disappearance test, the wet second impression, the verifier’s answer and the missing middle possibility.",
+    "2026-12-21": "Read the agreement in the margin, two stranded crates, the substitute desk, the promised audience, the buyer count and the revised funding deadline."
   }
 };
