@@ -575,5 +575,11 @@ export const dailyJournal = [
     "title": "Don’t trim the agreement",
     "image": "daily-2026-12-21-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Tell the artist before the truck leaves",
+    "image": "daily-2026-12-22-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
