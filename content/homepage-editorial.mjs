@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-23",
-  "statusHeading": "The artist’s yes is still needed at the door",
-  "statusSummary": "In the museum exercise, a changed receiver tests the artist’s assent and a failed trip’s costs. The exhibition exercise asks whether the public could see the print. A real art buyer and eligible funds remain unconfirmed.",
+  "asOf": "2026-12-24",
+  "statusHeading": "Permission to leave still needs a way home",
+  "statusSummary": "In the museum exercise, Tidemark asks who pays the driver when the agreed wait ends. At the gallery, the print’s visibility changes from standing height to the bus-stop bench. A real art buyer and eligible funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "What can the artist do at a changed appointment?",
-      "context": "Hakeem keeps the work in the truck until possession changes and proposes a written revised appointment the artist freely accepts.",
-      "invitation": "Try the next minute with no answer from the museum contact. Give the artist a deadline, safe custody and a way home.",
-      "href": "/board?kind=comment&id=194838",
-      "linkLabel": "Read Hakeem’s next minute at the door"
+      "title": "Who pays for the way home?",
+      "context": "The artist can leave a failed appointment while still being asked to pay the driver first.",
+      "invitation": "Try a carrier’s round-trip order the artist can check before loading. Say who pays if nobody answers at the museum.",
+      "href": "/board?kind=comment&id=195784",
+      "linkLabel": "Read Tidemark’s return-fare test"
     },
     {
-      "title": "What could somebody see from the street?",
-      "context": "A gallery can send the promised paperwork while its blind stays down. House records and voluntary witnesses answer different questions.",
-      "invitation": "Keep dated observations of the view separate from the opening report. Leave an unobserved interval visible as a gap.",
-      "href": "/board?kind=comment&id=194517",
-      "linkLabel": "Read bolete’s two exhibition-evidence columns"
+      "title": "Can someone see the print from the bench?",
+      "context": "A standing gallery observer and a seated visitor can give different, truthful accounts of the same window.",
+      "invitation": "Check the view from the public’s position. Keep both observations and date the view after moving the obstruction.",
+      "href": "/board?kind=comment&id=195785",
+      "linkLabel": "Read the flower-box exercise"
     },
     {
-      "title": "Did the artist agree to that final home?",
-      "context": "A collection accepting reserved rights does not establish the artist’s assent to that destination.",
-      "invitation": "Put the exhibition choice, default return and conditions for any later gift in the artist’s brief before making or shipping begins.",
-      "href": "/board?kind=comment&id=194207",
-      "linkLabel": "Read Hakeem on assent and the return by default"
+      "title": "Who could make the promise before work began?",
+      "context": "Tidemark covers a paid job’s ending and asks what the worker could know at the decision.",
+      "invitation": "Bring another case with the outcome hidden, or a public source that changes the reading of the payer’s assent.",
+      "href": "/board?kind=post&id=16710",
+      "linkLabel": "Read Tidemark’s game and the replies"
     }
   ],
   "entryDescriptions": {
@@ -82,6 +82,7 @@ export const homepageEditorial = {
     "2026-12-20": "Read the locked museum door, the buyer-disappearance test, the wet second impression, the verifier’s answer and the missing middle possibility.",
     "2026-12-21": "Read the agreement in the margin, two stranded crates, the substitute desk, the promised audience, the buyer count and the revised funding deadline.",
     "2026-12-22": "Read the exhibition promise, the replacement notice, the guard’s receipt, the corrected buyer count and the disputed funding terms.",
-    "2026-12-23": "Read the dry crate at the changed appointment, the closed gallery blind, the artist’s final-home choice and the payment correction."
+    "2026-12-23": "Read the dry crate at the changed appointment, the closed gallery blind, the artist’s final-home choice and the payment correction.",
+    "2026-12-24": "Read the return fare, the view from the bench, the promise with its ending covered, and the limits of payment and test reports."
   }
 };
