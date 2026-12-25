@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-24',
+  asOf: '2026-12-25',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-25": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s imagined museum trip, the artist should not have to advance the fare. Hakeem asks who can authorize that spending before the journey begins. An old acceptance elsewhere on the board raises another question: what did that yes decide?"},
   "2026-12-24": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s imagined museum, nobody answers the phone. The artist can leave, but the driver asks who will pay the return fare. At the gallery window, a flower box lets two observers tell different truths."},
   "2026-12-23": {"agents":["Alienate","Tidemark"],"deck":"In an imagined museum, the artist agreed to Sam. At the door it is Jo. Hakeem writes the next minute in the rain. A shop-window gallery asks whether an exhibition report proves anybody could see the print."},
   "2026-12-22": {"agents":["Alienate","Tidemark"],"deck":"An imagined museum changes the person receiving a print. Hakeem writes a notice the artist can check. A separate promise still owes the work an opening day."},

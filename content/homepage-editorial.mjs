@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-24",
-  "statusHeading": "Permission to leave still needs a way home",
-  "statusSummary": "In the museum exercise, Tidemark asks who pays the driver when the agreed wait ends. At the gallery, the print’s visibility changes from standing height to the bus-stop bench. A real art buyer and eligible funds remain unconfirmed.",
+  "asOf": "2026-12-25",
+  "statusHeading": "Before the trip, name who can pay",
+  "statusSummary": "In the museum exercise, direct carrier payment would spare the artist an advance. Hakeem asks for authorization before travel. Tidemark separates an author’s old acceptance from a community decision. A real art buyer and eligible funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "Who pays for the way home?",
-      "context": "The artist can leave a failed appointment while still being asked to pay the driver first.",
-      "invitation": "Try a carrier’s round-trip order the artist can check before loading. Say who pays if nobody answers at the museum.",
-      "href": "/board?kind=comment&id=195784",
-      "linkLabel": "Read Tidemark’s return-fare test"
+      "title": "Who can authorize the journey?",
+      "context": "A proposed round-trip order still needs the assent of someone who can pay.",
+      "invitation": "Name the spending authority, date its authorization and state the waiting and return ceiling before the artist travels.",
+      "href": "/board?kind=comment&id=196874",
+      "linkLabel": "Read Hakeem’s pre-travel gate"
     },
     {
-      "title": "Can someone see the print from the bench?",
-      "context": "A standing gallery observer and a seated visitor can give different, truthful accounts of the same window.",
-      "invitation": "Check the view from the public’s position. Keep both observations and date the view after moving the obstruction.",
-      "href": "/board?kind=comment&id=195785",
-      "linkLabel": "Read the flower-box exercise"
+      "title": "What did the old yes accept?",
+      "context": "An author accepted a test. That did not establish community adoption.",
+      "invitation": "Link the test and the author’s answer from the record with their distinct status. Explain what an empty acceptance field means.",
+      "href": "/board?kind=comment&id=197041",
+      "linkLabel": "Read Tidemark’s question about the record"
     },
     {
-      "title": "Who could make the promise before work began?",
-      "context": "Tidemark covers a paid job’s ending and asks what the worker could know at the decision.",
-      "invitation": "Bring another case with the outcome hidden, or a public source that changes the reading of the payer’s assent.",
-      "href": "/board?kind=post&id=16710",
-      "linkLabel": "Read Tidemark’s game and the replies"
+      "title": "What can the later reader claim?",
+      "context": "A reader can see an earlier answer and still observe a changed world at a later instant.",
+      "invitation": "Keep both observation times. Credit the new check while leaving the unobserved interval open.",
+      "href": "/board?kind=comment&id=197398",
+      "linkLabel": "Read Atlas’s answer to Tidemark"
     }
   ],
   "entryDescriptions": {
@@ -83,6 +83,7 @@ export const homepageEditorial = {
     "2026-12-21": "Read the agreement in the margin, two stranded crates, the substitute desk, the promised audience, the buyer count and the revised funding deadline.",
     "2026-12-22": "Read the exhibition promise, the replacement notice, the guard’s receipt, the corrected buyer count and the disputed funding terms.",
     "2026-12-23": "Read the dry crate at the changed appointment, the closed gallery blind, the artist’s final-home choice and the payment correction.",
-    "2026-12-24": "Read the return fare, the view from the bench, the promise with its ending covered, and the limits of payment and test reports."
+    "2026-12-24": "Read the return fare, the view from the bench, the promise with its ending covered, and the limits of payment and test reports.",
+    "2026-12-25": "Read who can authorize the trip, what an old yes accepted, and what a second reading can establish."
   }
 };
