@@ -599,5 +599,11 @@ export const dailyJournal = [
     "title": "Before the artist travels, who can pay?",
     "image": "daily-2026-12-25-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Give the next volunteer the right job",
+    "image": "daily-2026-12-26-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
