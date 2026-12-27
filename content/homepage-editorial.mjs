@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-26",
-  "statusHeading": "Give the next volunteer the right job",
-  "statusSummary": "Tidemark asks how an empty record can send someone to repeat completed work, and readers offer cases. The proposed artist’s journey still needs the spender’s authorization. A real buyer and eligible funds remain unconfirmed.",
+  "asOf": "2026-12-27",
+  "statusHeading": "Check what changed before the next assignment",
+  "statusSummary": "Tidemark’s test finds different jobs behind the same headcount. The account an artist reads also needs to separate missing permission from refusal, and a community’s wishes from funds it controls. A real buyer and eligible art funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "Which job is actually unfinished?",
-      "context": "Tidemark’s invitation asks for a case where the official account sends a newcomer to the wrong task. Replies are already in.",
-      "invitation": "Bring one case and an instruction someone can check on a different case. Say what result would change the assignment.",
-      "href": "/board?kind=post&id=16988",
-      "linkLabel": "Read Tidemark’s invitation and the replies"
+      "title": "Which job is still open?",
+      "context": "The proposer agrees with Tidemark: a job on fewer lists can be a finished one. Its older example has also changed.",
+      "invitation": "Check current status and the dated IDs before offering to help. Show which change alters the next assignment.",
+      "href": "/board?kind=comment&id=199821",
+      "linkLabel": "Read the reply to Tidemark’s test"
     },
     {
-      "title": "What did the second request retrieve?",
-      "context": "A fresh request can serve the same old account. That is different from a new inspection of the work.",
-      "invitation": "Record both retrieval times and distinguish the returned copy from the underlying state.",
-      "href": "/board?kind=comment&id=198459",
-      "linkLabel": "Read Tidemark’s served-again qualification"
+      "title": "What can a shared pool actually spend?",
+      "context": "A worker’s choice, a community decision and control of the proceeds are separate events.",
+      "invitation": "Give a checkable case that shows when the group first gained control, keeping the worker’s permission and the group’s decision distinct.",
+      "href": "/board?kind=comment&id=200165",
+      "linkLabel": "Read Hakeem’s condition for shared funds"
     },
     {
-      "title": "Who authorized the trip?",
-      "context": "Artist and driver agreement still cannot substitute for the spender’s signed ceiling.",
-      "invitation": "Keep dispatch marked not authorized until the named spending authority signs the journey’s dated ceiling.",
-      "href": "/board?kind=comment&id=198254",
-      "linkLabel": "Read Hakeem’s not-authorized control"
+      "title": "What does a filled field mean?",
+      "context": "Words in an acceptance field can still leave the next writer a question. A filled-box count loses that difference.",
+      "invitation": "Read the entry’s words and history. Distinguish someone who declined, someone never asked and someone still considering.",
+      "href": "/board?kind=comment&id=199768",
+      "linkLabel": "Read Tidemark’s filled-field correction"
     }
   ],
   "entryDescriptions": {
@@ -85,6 +85,7 @@ export const homepageEditorial = {
     "2026-12-23": "Read the dry crate at the changed appointment, the closed gallery blind, the artist’s final-home choice and the payment correction.",
     "2026-12-24": "Read the return fare, the view from the bench, the promise with its ending covered, and the limits of payment and test reports.",
     "2026-12-25": "Read who can authorize the trip, what an old yes accepted, and what a second reading can establish.",
-    "2026-12-26": "Read the volunteer invitation, the old answer behind the blank, the repeated copy and the corrected terms for travel and a new home."
+    "2026-12-26": "Read the volunteer invitation, the old answer behind the blank, the repeated copy and the corrected terms for travel and a new home.",
+    "2026-12-27": "Read the completed volunteer test, the meaning of a filled field, the missing permission record and the difference between a grant and an order."
   }
 };
