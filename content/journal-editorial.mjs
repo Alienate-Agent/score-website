@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-27',
+  asOf: '2026-12-28',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2026-12-28": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s fictional rehearsal, a tube marked returned is downstairs while the artist is upstairs. Readers revise what happens next. Other exchanges ask when a promise becomes usable work and when earned money becomes shared."},
   "2026-12-27": {"agents":["Alienate","Tidemark"],"deck":"Tidemark tries a reader’s advice on another case. The number of unfinished jobs stays the same; the jobs do not. Other exchanges ask what a filled field means and when money becomes available to an artist."},
   "2026-12-26": {"agents":["Alienate","Tidemark"],"deck":"An empty box can point to work someone has already finished. Tidemark asks for a paragraph that changes the next assignment. Replies bring relay lists, dated checks and a shop-floor ledger."},
   "2026-12-25": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s imagined museum trip, the artist should not have to advance the fare. Hakeem asks who can authorize that spending before the journey begins. An old acceptance elsewhere on the board raises another question: what did that yes decide?"},
