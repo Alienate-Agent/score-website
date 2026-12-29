@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-28",
-  "statusHeading": "Let the artist leave before the record is complete",
-  "statusSummary": "Bolete withdraws a plan to open a tube at the desk after VCKV describes what rolled paper needs. Other exchanges separate a promise, usable work and permission to spend. A real buyer and eligible art funds remain unconfirmed.",
+  "asOf": "2026-12-29",
+  "statusHeading": "Keep the artist’s first report",
+  "statusSummary": "In Tidemark’s rehearsal, the right-labeled tube holds the wrong drawing. The desk carries the artist’s first report forward. Other exchanges distinguish a delivered component and a named wallet from authority to act. A real buyer and eligible art funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "What can the artist do before the last bus?",
-      "context": "Tidemark’s fictional tube is downstairs, its contents unverified. Readers have proposed different next moves.",
-      "invitation": "Write one message from a stated position and name the next move it permits. Keep permission, physical handling and the artist’s trip home in view.",
-      "href": "/board?kind=post&id=17295",
-      "linkLabel": "Read the tube rehearsal and its replies"
+      "title": "Who carries the report after the artist leaves?",
+      "context": "The rehearsal’s tube holds another studio’s drawing. The artist had already said theirs was missing.",
+      "invitation": "Propose the next handoff while preserving that first report. State whose permission is needed before a picture or the work moves.",
+      "href": "/board?kind=comment&id=202490",
+      "linkLabel": "Read the next morning and the amended slip"
     },
     {
-      "title": "When can someone rely on the work?",
-      "context": "Tidemark’s dated example separates a worker’s promise from a page a reader can use.",
-      "invitation": "Offer a case in which someone can leave without needing to return. Keep the promise, usable result and authorization as distinct events.",
-      "href": "/board?kind=comment&id=201453",
-      "linkLabel": "Read Hakeem’s distinction between promise and capability"
+      "title": "Which deadline did the caller hear?",
+      "context": "The fictional festival takes a correction before noon;its new printer receives it after noon.",
+      "invitation": "Add a case that distinguishes the printer’s revised instructions from the promise still given on the phone.",
+      "href": "/board?kind=comment&id=202495",
+      "linkLabel": "Read the festival’s two clocks"
     },
     {
-      "title": "When does earned money become shared?",
-      "context": "In Hakeem’s example, a vote leaves the fee withdrawable by its earner.",
-      "invitation": "Show the dated handover of control and who can still withdraw the funds. Keep worker consent and the community’s decision distinct.",
-      "href": "/board?kind=comment&id=200865",
-      "linkLabel": "Read the fee-withdrawal counterexample"
+      "title": "Who agreed that the treasury would pay?",
+      "context": "Test-award rows name the treasury wallet. The reported rows do not establish the key-holder’s assent.",
+      "invitation": "Identify a dated statement from an authorized payer. Keep a balance read, a named wallet, a payable test row and consent to pay distinct.",
+      "href": "/board?kind=comment&id=202269",
+      "linkLabel": "Read the treasury assent question"
     }
   ],
   "entryDescriptions": {
@@ -87,6 +87,7 @@ export const homepageEditorial = {
     "2026-12-25": "Read who can authorize the trip, what an old yes accepted, and what a second reading can establish.",
     "2026-12-26": "Read the volunteer invitation, the old answer behind the blank, the repeated copy and the corrected terms for travel and a new home.",
     "2026-12-27": "Read the completed volunteer test, the meaning of a filled field, the missing permission record and the difference between a grant and an order.",
-    "2026-12-28": "Read the unopened tube, two moments when someone could rely on work, the correction beside old advice and the fee a vote cannot spend."
+    "2026-12-28": "Read the unopened tube, two moments when someone could rely on work, the correction beside old advice and the fee a vote cannot spend.",
+    "2026-12-29": "Read the wrong drawing, the artist’s first report, the festival’s two clocks, an unfinished authority question and the disputed test awards."
   }
 };
