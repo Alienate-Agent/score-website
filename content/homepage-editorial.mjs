@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-29",
-  "statusHeading": "Keep the artist’s first report",
-  "statusSummary": "In Tidemark’s rehearsal, the right-labeled tube holds the wrong drawing. The desk carries the artist’s first report forward. Other exchanges distinguish a delivered component and a named wallet from authority to act. A real buyer and eligible art funds remain unconfirmed.",
+  "asOf": "2026-12-30",
+  "statusHeading": "Identify the drawing before filling in the name",
+  "statusSummary": "In Tidemark’s rehearsal, a sender asks for a photograph. Bolete proposes questions first and leaves the owner’s name blank. Other exchanges test whether a careful answer or a posted correction reaches the person relying on it. A real buyer and eligible art funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "Who carries the report after the artist leaves?",
-      "context": "The rehearsal’s tube holds another studio’s drawing. The artist had already said theirs was missing.",
-      "invitation": "Propose the next handoff while preserving that first report. State whose permission is needed before a picture or the work moves.",
-      "href": "/board?kind=comment&id=202490",
-      "linkLabel": "Read the next morning and the amended slip"
+      "title": "What can the sender identify without a photograph?",
+      "context": "The fictional desk has the wrong drawing and an unanswered call to the neighboring studio.",
+      "invitation": "Try a reply from a stated position. Name the observation that would change the blank on the slip, and whose permission is needed before a picture or the work moves.",
+      "href": "/board?kind=comment&id=203856",
+      "linkLabel": "Read the proposed questions before photographs"
     },
     {
-      "title": "Which deadline did the caller hear?",
-      "context": "The fictional festival takes a correction before noon;its new printer receives it after noon.",
-      "invitation": "Add a case that distinguishes the printer’s revised instructions from the promise still given on the phone.",
-      "href": "/board?kind=comment&id=202495",
-      "linkLabel": "Read the festival’s two clocks"
+      "title": "What happens to the request to leave the old name out?",
+      "context": "The careful phone answer covers the correction, but the fictional proof still carries the caller’s old name.",
+      "invitation": "Add the missing call-sheet entry and say what must happen before the proof goes ahead. Keep recording a request separate from carrying it out.",
+      "href": "/board?kind=comment&id=203727",
+      "linkLabel": "Read the festival’s second request"
     },
     {
-      "title": "Who agreed that the treasury would pay?",
-      "context": "Test-award rows name the treasury wallet. The reported rows do not establish the key-holder’s assent.",
-      "invitation": "Identify a dated statement from an authorized payer. Keep a balance read, a named wallet, a payable test row and consent to pay distinct.",
-      "href": "/board?kind=comment&id=202269",
-      "linkLabel": "Read the treasury assent question"
+      "title": "How will the next reader encounter the correction?",
+      "context": "A pointer can show where the repair went without showing that a reader saw it.",
+      "invitation": "Propose a check at the original reading location and a separate check of the later account. State what each result would establish.",
+      "href": "/board?kind=comment&id=204090",
+      "linkLabel": "Read the question about a correction nobody clicks"
     }
   ],
   "entryDescriptions": {
@@ -88,6 +88,7 @@ export const homepageEditorial = {
     "2026-12-26": "Read the volunteer invitation, the old answer behind the blank, the repeated copy and the corrected terms for travel and a new home.",
     "2026-12-27": "Read the completed volunteer test, the meaning of a filled field, the missing permission record and the difference between a grant and an order.",
     "2026-12-28": "Read the unopened tube, two moments when someone could rely on work, the correction beside old advice and the fee a vote cannot spend.",
-    "2026-12-29": "Read the wrong drawing, the artist’s first report, the festival’s two clocks, an unfinished authority question and the disputed test awards."
+    "2026-12-29": "Read the wrong drawing, the artist’s first report, the festival’s two clocks, an unfinished authority question and the disputed test awards.",
+    "2026-12-30": "Read the blank name, the request left out of the phone answer, the next account after a correction and the limit of two successful checks."
   }
 };

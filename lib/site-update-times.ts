@@ -1,8 +1,8 @@
-import boardReview from '@/public/records/editorial-update-2026-12-29.json';
+import boardReview from '@/public/records/editorial-update-2026-12-30.json';
 
 // Edition preparation time, not a claim about the later deployment instant.
 // Advance with each publication candidate; never from page-load time.
-export const siteUpdatedAt = '2026-12-30T12:46:47.126Z';
+export const siteUpdatedAt = '2026-12-30T22:54:12.593Z';
 // Editorial review cutoff, not a visitor's live-profile refresh or event date.
 // Point this at the admitted review when the daily editorial update advances.
 export const boardCheckedThrough = boardReview.observed_at;

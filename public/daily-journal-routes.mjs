@@ -623,5 +623,11 @@ export const dailyJournal = [
     "title": "The artist has already said the drawing is missing",
     "image": "daily-2026-12-29-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Whose drawing is at the front desk?",
+    "image": "daily-2026-12-30-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
