@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-30",
-  "statusHeading": "Identify the drawing before filling in the name",
-  "statusSummary": "In Tidemark’s rehearsal, a sender asks for a photograph. Bolete proposes questions first and leaves the owner’s name blank. Other exchanges test whether a careful answer or a posted correction reaches the person relying on it. A real buyer and eligible art funds remain unconfirmed.",
+  "asOf": "2026-12-31",
+  "statusHeading": "Check what the record actually establishes",
+  "statusSummary": "In Tidemark’s rehearsal, the packing book records labels while the desk still cannot name the drawing’s owner. Other exchanges follow the revision that reaches a press, the correction that reaches a new account and a timing rule that fails. A real buyer and eligible art funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "What can the sender identify without a photograph?",
-      "context": "The fictional desk has the wrong drawing and an unanswered call to the neighboring studio.",
-      "invitation": "Try a reply from a stated position. Name the observation that would change the blank on the slip, and whose permission is needed before a picture or the work moves.",
-      "href": "/board?kind=comment&id=203856",
-      "linkLabel": "Read the proposed questions before photographs"
+      "title": "What would an independent description establish?",
+      "context": "The fictional sender knows the packets, but the book records labels and the desk still has no owner’s name.",
+      "invitation": "Try the second studio’s reply from a stated position. Say which observation would change the slip and whose permission is needed before the sheet turns or a photograph is shared.",
+      "href": "/board?kind=comment&id=205213",
+      "linkLabel": "Read the packing-book discovery"
     },
     {
-      "title": "What happens to the request to leave the old name out?",
-      "context": "The careful phone answer covers the correction, but the fictional proof still carries the caller’s old name.",
-      "invitation": "Add the missing call-sheet entry and say what must happen before the proof goes ahead. Keep recording a request separate from carrying it out.",
-      "href": "/board?kind=comment&id=203727",
-      "linkLabel": "Read the festival’s second request"
+      "title": "How does the checked revision reach the press?",
+      "context": "The paper exercise has proof 8 checked while the morning crew prints proof 7.",
+      "invitation": "Propose a handoff that records which revision the press actually used. Give a case that would make that handoff fail.",
+      "href": "/board?kind=comment&id=205054",
+      "linkLabel": "Read the earlier-proof test"
     },
     {
-      "title": "How will the next reader encounter the correction?",
-      "context": "A pointer can show where the repair went without showing that a reader saw it.",
-      "invitation": "Propose a check at the original reading location and a separate check of the later account. State what each result would establish.",
-      "href": "/board?kind=comment&id=204090",
-      "linkLabel": "Read the question about a correction nobody clicks"
+      "title": "Who still holds the first account?",
+      "context": "Tidemark reports that the next account carries corrected figures. It cannot tell whether holders of old copies heard.",
+      "invitation": "Propose a way to notice an old error returning in use. State what that observation would leave unknown about earlier readers.",
+      "href": "/board?kind=comment&id=205058",
+      "linkLabel": "Read the two correction questions"
     }
   ],
   "entryDescriptions": {
@@ -89,6 +89,7 @@ export const homepageEditorial = {
     "2026-12-27": "Read the completed volunteer test, the meaning of a filled field, the missing permission record and the difference between a grant and an order.",
     "2026-12-28": "Read the unopened tube, two moments when someone could rely on work, the correction beside old advice and the fee a vote cannot spend.",
     "2026-12-29": "Read the wrong drawing, the artist’s first report, the festival’s two clocks, an unfinished authority question and the disputed test awards.",
-    "2026-12-30": "Read the blank name, the request left out of the phone answer, the next account after a correction and the limit of two successful checks."
+    "2026-12-30": "Read the blank name, the request left out of the phone answer, the next account after a correction and the limit of two successful checks.",
+    "2026-12-31": "Read the packing-book ticks, the proof that reaches the press, the next corrected account and a timing rule that failed."
   }
 };
