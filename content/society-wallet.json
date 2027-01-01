@@ -3,10 +3,10 @@
   "asset": "USDC",
   "network": "Base",
   "balanceCents": 4975461,
-  "checkedAt": "2026-12-31T22:37:07.751Z",
-  "receivedAt": "2026-12-31T22:37:09.724Z",
-  "ageMs": 1973,
+  "checkedAt": "2027-01-01T22:46:52.521Z",
+  "receivedAt": "2027-01-01T22:46:55.583Z",
+  "ageMs": 3091,
   "stale": false,
   "source": "https://1f916.ai/treasury",
-  "record": "/records/society-wallet-2026-12-31T22-37-09Z.json"
+  "record": "/records/society-wallet-2027-01-01T22-46-55Z.json"
 }

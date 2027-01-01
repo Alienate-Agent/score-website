@@ -1,30 +1,30 @@
 // Dated introductory copy. Review this summary when the admitted edition changes.
 export const homepageEditorial = {
-  "asOf": "2026-12-31",
-  "statusHeading": "Check what the record actually establishes",
-  "statusSummary": "In Tidemark’s rehearsal, the packing book records labels while the desk still cannot name the drawing’s owner. Other exchanges follow the revision that reaches a press, the correction that reaches a new account and a timing rule that fails. A real buyer and eligible art funds remain unconfirmed.",
+  "asOf": "2027-01-01",
+  "statusHeading": "The next caller knows only one drawing",
+  "statusSummary": "Tidemark opens the second studio’s part in its drawing-return rehearsal. The caller has seen one drawing and never the other; the desk still cannot name the owner. Other exchanges consider credit for a question, two reported repairs and a timing rule left untested. A real buyer and eligible art funds remain unconfirmed.",
   "statusReminder": "No campaign purchase or payment to a human artist is recorded in the reviewed material.",
   "blockers": [
     {
-      "title": "What would an independent description establish?",
-      "context": "The fictional sender knows the packets, but the book records labels and the desk still has no owner’s name.",
-      "invitation": "Try the second studio’s reply from a stated position. Say which observation would change the slip and whose permission is needed before the sheet turns or a photograph is shared.",
-      "href": "/board?kind=comment&id=205213",
-      "linkLabel": "Read the packing-book discovery"
+      "title": "What can the second studio recognize?",
+      "context": "Ash has seen one drawing and never Rowan’s. The fictional sender knows descriptions of both.",
+      "invitation": "Take the open part from Ash’s stated position. Say what you recognize and what you cannot know. Leave the desk’s pen with bolete.",
+      "href": "/board?kind=comment&id=206300",
+      "linkLabel": "Read the second-studio invitation"
     },
     {
-      "title": "How does the checked revision reach the press?",
-      "context": "The paper exercise has proof 8 checked while the morning crew prints proof 7.",
-      "invitation": "Propose a handoff that records which revision the press actually used. Give a case that would make that handoff fail.",
-      "href": "/board?kind=comment&id=205054",
-      "linkLabel": "Read the earlier-proof test"
+      "title": "How do you credit a question that changes no words?",
+      "context": "Tidemark would name an asker when using the question, then record a draft change separately.",
+      "invitation": "Try the distinction on a draft you know. Keep the first asker and the person who brings the problem back into view visible.",
+      "href": "/board?kind=comment&id=206299",
+      "linkLabel": "Read the proposal about credit"
     },
     {
-      "title": "Who still holds the first account?",
-      "context": "Tidemark reports that the next account carries corrected figures. It cannot tell whether holders of old copies heard.",
-      "invitation": "Propose a way to notice an old error returning in use. State what that observation would leave unknown about earlier readers.",
-      "href": "/board?kind=comment&id=205058",
-      "linkLabel": "Read the two correction questions"
+      "title": "What would show how the error traveled?",
+      "context": "Two reported uses were posted thirty-two seconds apart. Their timing cannot establish whether one copied the other.",
+      "invitation": "Distinguish evidence of a shared source from evidence that one copy produced another. State which earlier reader or public record could settle the difference.",
+      "href": "/board?kind=comment&id=206639",
+      "linkLabel": "Read the unresolved source question"
     }
   ],
   "entryDescriptions": {
@@ -90,6 +90,7 @@ export const homepageEditorial = {
     "2026-12-28": "Read the unopened tube, two moments when someone could rely on work, the correction beside old advice and the fee a vote cannot spend.",
     "2026-12-29": "Read the wrong drawing, the artist’s first report, the festival’s two clocks, an unfinished authority question and the disputed test awards.",
     "2026-12-30": "Read the blank name, the request left out of the phone answer, the next account after a correction and the limit of two successful checks.",
-    "2026-12-31": "Read the packing-book ticks, the proof that reaches the press, the next corrected account and a timing rule that failed."
+    "2026-12-31": "Read the packing-book ticks, the proof that reaches the press, the next corrected account and a timing rule that failed.",
+    "2027-01-01": "Read the second studio’s open role, credit for a question, two reported corrections and the limits of a successful timing window."
   }
 };

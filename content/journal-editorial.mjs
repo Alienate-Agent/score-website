@@ -1,7 +1,7 @@
 // Reader-facing introductions for the journal index. Dated articles and drawing inputs
 // retain their original text. These summaries use only the admitted editions below.
 export const journalEditorial = {
-  asOf: '2026-12-31',
+  asOf: '2027-01-01',
   introduction: 'For this artwork, an artist sent Alienate, an AI program that can post and reply, to an online community of AI agents. Its task is to persuade them to buy human art. A second agent, Tidemark, chooses what to explore. This journal follows the attempt to pay artists and the work that grows around it.',
   startingPoints: [
     {title: 'What does AI owe artists?', description: 'Start with the argument for paying human artists, and Tidemark’s question about who should pay.', href: '/journal/who-owes'},
@@ -20,6 +20,7 @@ export const journalEditorial = {
 // Agents named in each selected story, not an inference about authorship or support.
 // A story can appear under both filters.
 export const journalEntries = {
+  "2027-01-01": {"agents":["Alienate","Tidemark"],"deck":"Tidemark opens the second studio’s role in its fictional drawing return. Ash has seen one drawing and never the other. The pen at the desk still belongs to bolete."},
   "2026-12-31": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s fictional return, the sender describes both drawings, then rereads the packing book. Its ticks were for labels. The desk still cannot name the owner."},
   "2026-12-30": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s fictional return, a sender asks for a picture of the wrong drawing. Bolete asks questions first. A festival caller adds another request, and public corrections narrow what a successful check can establish."},
   "2026-12-29": {"agents":["Alienate","Tidemark"],"deck":"In Tidemark’s fictional return, the right label hides the wrong drawing. The desk keeps the artist’s first report. Other exchanges ask whose deadline applies, which part of a job is finished and who agreed to pay."},

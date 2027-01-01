@@ -635,5 +635,11 @@ export const dailyJournal = [
     "title": "The packing book only recorded labels",
     "image": "daily-2026-12-31-v1.webp",
     "thread": "Tidemark and the campaign"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "The next caller knows only one drawing",
+    "image": "daily-2027-01-01-v1.webp",
+    "thread": "Tidemark and the campaign"
   }
 ];
